@@ -1,0 +1,671 @@
+
+======================================================================
+  ToMForge — Positional Shortcuts in Theory of Mind Benchmarks
+  Complete experiment suite
+======================================================================
+  Device: Apple M-series MPS
+
+  Running on: mps
+
+======================================================================
+  Exp 01 — Shortcut Verification (foundational check)
+======================================================================
+  Checking Q2 shortcut in generate_2nd_order ...
+  2nd-order Q2 shortcut check (n=881):
+    first=0.333  mid=0.312  last=0.333  ✓ clean (all heuristics ≤ 0.50)
+
+  ✓ 01 complete (00:00:00)
+
+===========================================================================
+EXPERIMENT 01 — Shortcut Verification
+===========================================================================
+
+  Dataset                Story type       First      Mid     Last   Status
+  ------------------------------------------------------------------------
+  fixed                  FalseBelief      0.348    0.334    0.000   ✓ clean
+  fixed                  TrueBelief       0.000    0.302    0.698   ✓ structural (benign)
+
+  partial_fix            FalseBelief      0.000    1.000    0.000   ✗ SHORTCUT
+  partial_fix            TrueBelief       0.000    0.000    1.000   ✓ structural (benign)
+
+  naive                  FalseBelief      1.000    0.000    0.000   ✗ SHORTCUT
+  naive                  TrueBelief       0.000    1.000    1.000   ✓ structural (benign)
+
+  4char                  FalseBelief      0.317    0.343    0.000   ✓ clean
+  4char                  TrueBelief       0.000    0.323    0.677   ✓ structural (benign)
+
+  2nd_order_q2           Q2 answer        0.333    0.312    0.333   ✓ clean
+    ()
+
+
+
+======================================================================
+  Exp 02 — Main Training: 3 Architectures × 3 Seeds
+======================================================================
+
+  Transformer_1L (5,467 params)
+  [seed 1] Step      0: FB=0.000  TB=0.000  (0s)
+  [seed 1] Step    500: FB=0.863  TB=0.701  (3s)
+  [seed 1] Step   1000: FB=1.000  TB=0.762  (6s)
+  [seed 1] Step   1500: FB=1.000  TB=0.693  (9s)
+  [seed 1] Step   2000: FB=1.000  TB=0.813  (12s)
+  [seed 1] Step   2500: FB=1.000  TB=0.738  (15s)
+  [seed 1] Step   3000: FB=1.000  TB=0.793  (18s)
+  [seed 2] Step      0: FB=0.000  TB=0.000  (0s)
+  [seed 2] Step    500: FB=0.626  TB=0.449  (3s)
+  [seed 2] Step   1000: FB=0.751  TB=0.718  (6s)
+  [seed 2] Step   1500: FB=0.721  TB=0.749  (9s)
+  [seed 2] Step   2000: FB=0.797  TB=0.847  (12s)
+  [seed 2] Step   2500: FB=0.823  TB=1.000  (15s)
+  [seed 2] Step   3000: FB=0.897  TB=1.000  (18s)
+  [seed 3] Step      0: FB=0.000  TB=0.000  (0s)
+  [seed 3] Step    500: FB=0.370  TB=0.563  (3s)
+  [seed 3] Step   1000: FB=0.544  TB=0.801  (6s)
+  [seed 3] Step   1500: FB=0.642  TB=0.799  (9s)
+  [seed 3] Step   2000: FB=0.574  TB=0.805  (12s)
+  [seed 3] Step   2500: FB=0.683  TB=0.748  (15s)
+  [seed 3] Step   3000: FB=0.788  TB=0.823  (18s)
+
+  Transformer_2L (8,747 params)
+  [seed 1] Step      0: FB=0.000  TB=0.143  (0s)
+  [seed 1] Step    500: FB=0.938  TB=0.918  (4s)
+  [seed 1] Step   1000: FB=1.000  TB=1.000  (8s)
+  [seed 1] Step   1500: FB=1.000  TB=1.000  (12s)
+  [seed 1] Step   2000: FB=1.000  TB=1.000  (16s)
+  [seed 1] Step   2500: FB=1.000  TB=1.000  (20s)
+  [seed 1] Step   3000: FB=1.000  TB=1.000  (24s)
+  [seed 2] Step      0: FB=0.000  TB=0.000  (0s)
+  [seed 2] Step    500: FB=0.695  TB=0.665  (4s)
+  [seed 2] Step   1000: FB=1.000  TB=0.830  (8s)
+  [seed 2] Step   1500: FB=1.000  TB=0.882  (12s)
+  [seed 2] Step   2000: FB=1.000  TB=0.944  (16s)
+  [seed 2] Step   2500: FB=1.000  TB=1.000  (20s)
+  [seed 2] Step   3000: FB=1.000  TB=1.000  (24s)
+  [seed 3] Step      0: FB=0.000  TB=0.000  (0s)
+  [seed 3] Step    500: FB=0.859  TB=0.933  (4s)
+  [seed 3] Step   1000: FB=0.975  TB=0.973  (8s)
+  [seed 3] Step   1500: FB=0.976  TB=0.980  (12s)
+  [seed 3] Step   2000: FB=0.980  TB=0.992  (17s)
+  [seed 3] Step   2500: FB=0.976  TB=1.000  (21s)
+  [seed 3] Step   3000: FB=1.000  TB=1.000  (25s)
+
+  LSTM_2L (62,539 params)
+  [seed 1] Step      0: FB=0.000  TB=0.000  (0s)
+  [seed 1] Step    500: FB=0.273  TB=0.279  (3s)
+  [seed 1] Step   1000: FB=0.395  TB=0.313  (6s)
+  [seed 1] Step   1500: FB=0.544  TB=0.479  (9s)
+  [seed 1] Step   2000: FB=1.000  TB=1.000  (12s)
+  [seed 1] Step   2500: FB=1.000  TB=1.000  (15s)
+  [seed 1] Step   3000: FB=1.000  TB=1.000  (18s)
+  [seed 2] Step      0: FB=0.000  TB=0.000  (0s)
+  [seed 2] Step    500: FB=0.614  TB=0.823  (3s)
+  [seed 2] Step   1000: FB=1.000  TB=1.000  (6s)
+  [seed 2] Step   1500: FB=1.000  TB=1.000  (9s)
+  [seed 2] Step   2000: FB=1.000  TB=1.000  (12s)
+  [seed 2] Step   2500: FB=1.000  TB=1.000  (15s)
+  [seed 2] Step   3000: FB=1.000  TB=1.000  (18s)
+  [seed 3] Step      0: FB=0.000  TB=0.000  (0s)
+  [seed 3] Step    500: FB=0.309  TB=0.290  (3s)
+  [seed 3] Step   1000: FB=0.791  TB=1.000  (6s)
+  [seed 3] Step   1500: FB=0.976  TB=0.988  (9s)
+  [seed 3] Step   2000: FB=1.000  TB=1.000  (12s)
+  [seed 3] Step   2500: FB=1.000  TB=1.000  (15s)
+  [seed 3] Step   3000: FB=0.989  TB=1.000  (18s)
+
+  ✓ 02 complete (00:03:00)
+
+============================================================
+EXPERIMENT 02 — Training Results
+============================================================
+  Model                  Seed   Final FB   Final TB
+  --------------------------------------------------
+  Transformer_1L            1      1.000      0.793
+  Transformer_1L            2      0.897      1.000
+  Transformer_1L            3      0.788      0.823
+  Transformer_2L            1      1.000      1.000
+  Transformer_2L            2      1.000      1.000
+  Transformer_2L            3      1.000      1.000
+  LSTM_2L                   1      1.000      1.000
+  LSTM_2L                   2      1.000      1.000
+  LSTM_2L                   3      0.989      1.000
+
+======================================================================
+  Exp 02 — Before/After Shortcut Comparison (3 seeds)
+======================================================================
+  Naive format seed1: FB=0.160 TB=0.076 shortcut_rate=1.000
+  Naive format seed2: FB=0.073 TB=0.000 shortcut_rate=1.000
+  Naive format seed3: FB=0.159 TB=0.250 shortcut_rate=1.000
+  Naive format MEAN: FB=0.131±0.050 TB=0.109±0.128 rate=1.000±0.000
+  Fixed format seed1: FB=1.000 TB=1.000 shortcut_rate=0.323
+  Fixed format seed2: FB=1.000 TB=1.000 shortcut_rate=0.301
+  Fixed format seed3: FB=1.000 TB=1.000 shortcut_rate=0.336
+  Fixed format MEAN: FB=1.000±0.000 TB=1.000±0.000 rate=0.320±0.018
+
+  ✓ 02b complete (00:02:28)
+
+================================================================================
+EXPERIMENT 02 — Before/After: Shortcut Rate vs Accuracy (3 seeds, mean±SD)
+================================================================================
+  Shortcut rate = fraction of FB stories where model predicts first-container.
+  Random baseline = 0.333 (chance).
+
+  Training Data                            FB           TB    Shortcut Rate
+  --------------------------------------------------------------------------
+  Naive format       0.131±0.050 0.109±0.128   1.000±0.000
+  Fixed format             1.000±0.000 1.000±0.000   0.320±0.018
+
+  Random baselines: Accuracy=0.500, Shortcut rate=0.333
+
+======================================================================
+  Exp 03 — OOD Robustness
+======================================================================
+
+  ✓ 03 complete (00:00:25)
+
+============================================================
+EXPERIMENT 03 — OOD Robustness
+============================================================
+  Condition                       FB       TB
+  --------------------------------------------
+  Baseline                     1.000    1.000
+  Noisy                        0.270    0.163
+  OOD: 'sleeps'                0.978    1.000
+  OOD: 'exits'                 1.000    1.000
+
+======================================================================
+  Exp 04 — Statistical Rigour (10 seeds, t-test)
+======================================================================
+
+  Transformer_1L
+    Seed  1: TB@ 1000 FB@ 1500 gap=  +500
+    Seed  2: TB@ 2400 FB@ 2800 gap=  +400
+    Seed  3: TB@ 3000 FB@ 3000 gap=    +0
+    Seed  4: TB@ 3000 FB@  700 gap= -2300
+    Seed  5: TB@  400 FB@  500 gap=  +100
+    Seed  6: TB@ 1100 FB@ 1300 gap=  +200
+    Seed  7: TB@ 1100 FB@  900 gap=  -200
+    Seed  8: TB@ 1500 FB@ 1200 gap=  -300
+    Seed  9: TB@  700 FB@  500 gap=  -200
+    Seed 10: TB@ 3000 FB@ 3000 gap=    +0
+    → Mean: -180 ± 789  t-test p=0.756 n.s.  Wilcoxon p=0.582 n.s.  d=-0.23
+
+  Transformer_2L
+    Seed  1: TB@  700 FB@  600 gap=  -100
+    Seed  2: TB@ 1000 FB@  600 gap=  -400
+    Seed  3: TB@  400 FB@  600 gap=  +200
+    Seed  4: TB@  900 FB@  700 gap=  -200
+    Seed  5: TB@ 1200 FB@  500 gap=  -700
+    Seed  6: TB@  700 FB@  600 gap=  -100
+    Seed  7: TB@  400 FB@  500 gap=  +100
+    Seed  8: TB@  600 FB@ 1000 gap=  +400
+    Seed  9: TB@  600 FB@  700 gap=  +100
+    Seed 10: TB@  700 FB@  400 gap=  -300
+    → Mean: -100 ± 320  t-test p=0.826 n.s.  Wilcoxon p=0.812 n.s.  d=-0.31
+
+  LSTM_2L
+    Seed  1: TB@ 1200 FB@ 1200 gap=    +0
+    Seed  2: TB@  500 FB@  500 gap=    +0
+    Seed  3: TB@  800 FB@ 1000 gap=  +200
+    Seed  4: TB@ 1300 FB@ 1500 gap=  +200
+    Seed  5: TB@ 1400 FB@ 1500 gap=  +100
+    Seed  6: TB@ 1100 FB@ 1100 gap=    +0
+    Seed  7: TB@  800 FB@ 1000 gap=  +200
+    Seed  8: TB@  800 FB@  800 gap=    +0
+    Seed  9: TB@  900 FB@ 1000 gap=  +100
+    Seed 10: TB@ 1000 FB@ 1100 gap=  +100
+    → Mean: 90 ± 88  t-test p=0.005 **  Wilcoxon p=0.016 *  d=1.03
+
+  ✓ 04 complete (00:12:41)
+
+===========================================================================
+EXPERIMENT 04 — Statistical Rigour (10 seeds)
+===========================================================================
+  Model                  Mean Gap       SD   t-test p   Wilcox p   Sig      d
+  ---------------------------------------------------------------------------
+  Transformer_1L             -180      789      0.756      0.582  n.s.  -0.23 ✓
+  Transformer_2L             -100      320      0.826      0.812  n.s.  -0.31 ✓
+  LSTM_2L                     +90       88      0.005      0.016    **   1.03 △
+
+
+======================================================================
+  Exp 05 — Cultural Bias (Indian names OOD)
+======================================================================
+  Seed 1: Western FB=1.000 TB=1.000 | Indian FB=0.992 TB=0.983 | drop=+0.008
+  Seed 2: Western FB=1.000 TB=1.000 | Indian FB=0.958 TB=0.977 | drop=+0.042
+  Seed 3: Western FB=1.000 TB=1.000 | Indian FB=0.946 TB=1.000 | drop=+0.054
+
+  ✓ 05 complete (00:01:14)
+
+====================================================================
+EXPERIMENT 05 — Cultural Bias (3 seeds, paired t-test)
+====================================================================
+  Western (train dist): FB=1.000+/-0.000  TB=1.000
+  Indian  (OOD):        FB=0.966+/-0.024  TB=0.987
+  Mean FB drop:         +0.034 +/- 0.024
+  Paired t-test (H1: drop>0): p=0.065  n.s. (no bias)
+
+
+======================================================================
+  Exp 06 — 4-Character Extension (dual-agent phase transition)
+======================================================================
+  Exp06 — Nano
+    Seed 1 step 2000: FB=0.500 TB=0.470
+    Seed 1 FINAL: FB=0.505 TB=0.406
+    Seed 2 step 2000: FB=0.485 TB=0.485
+    Seed 2 FINAL: FB=0.409 TB=0.495
+    Seed 3 step 2000: FB=0.490 TB=0.481
+    Seed 3 FINAL: FB=0.589 TB=0.400
+  → Mean FB=0.501±0.090  TB=0.434±0.053  not solved ✗
+  Exp06 — Micro
+    Seed 1 step 2000: FB=0.485 TB=0.559
+    Seed 1 step 4000: FB=0.497 TB=0.493
+    Seed 1 FINAL: FB=0.508 TB=0.403
+    Seed 2 step 2000: FB=0.515 TB=0.500
+    Seed 2 step 4000: FB=0.503 TB=0.507
+    Seed 2 FINAL: FB=0.502 TB=0.508
+    Seed 3 step 2000: FB=0.593 TB=0.393
+    Seed 3 step 4000: FB=0.561 TB=0.497
+    Seed 3 FINAL: FB=0.541 TB=0.503
+  → Mean FB=0.517±0.021  TB=0.471±0.059  not solved ✗
+  Exp06 — Small
+    Seed 1 step 2000: FB=0.500 TB=0.535
+    Seed 1 step 4000: FB=0.497 TB=0.517
+    Seed 1 step 6000: FB=0.519 TB=0.490
+    Seed 1 FINAL: FB=0.515 TB=0.479
+    Seed 2 step 2000: FB=0.536 TB=0.475
+    Seed 2 step 4000: FB=0.487 TB=0.542
+    Seed 2 step 6000: FB=0.462 TB=0.557
+    Seed 2 FINAL: FB=0.526 TB=0.470
+    Seed 3 step 2000: FB=1.000 TB=1.000
+    Seed 3 step 4000: FB=1.000 TB=1.000
+    Seed 3 step 6000: FB=1.000 TB=1.000
+    Seed 3 FINAL: FB=1.000 TB=1.000
+  → Mean FB=0.680±0.277  TB=0.650±0.303  not solved ✗
+  Exp06 — Medium
+    Seed 1 step 2000: FB=0.566 TB=0.460
+    Seed 1 step 4000: FB=0.508 TB=0.473
+    Seed 1 step 6000: FB=1.000 TB=1.000
+    Seed 1 step 8000: FB=1.000 TB=1.000
+    Seed 1 FINAL: FB=1.000 TB=1.000
+    Seed 2 step 2000: FB=0.469 TB=0.549
+    Seed 2 step 4000: FB=0.487 TB=0.562
+    Seed 2 step 6000: FB=0.510 TB=0.505
+    Seed 2 step 8000: FB=0.481 TB=0.478
+    Seed 2 FINAL: FB=0.468 TB=0.437
+    Seed 3 step 2000: FB=0.521 TB=0.388
+    Seed 3 step 4000: FB=1.000 TB=0.913
+    Seed 3 step 6000: FB=1.000 TB=1.000
+    Seed 3 step 8000: FB=1.000 TB=1.000
+    Seed 3 FINAL: FB=1.000 TB=1.000
+  → Mean FB=0.823±0.307  TB=0.812±0.325  not solved ✗
+
+  ✓ 06 complete (00:34:21)
+
+====================================================================
+EXPERIMENT 06 — 4-Character Extension (3 seeds)
+====================================================================
+  Scale            Params     FB mean±SD     TB mean±SD     Solved
+  ----------------------------------------------------------------
+  Nano              8,747   0.501±0.090   0.434±0.053       no ✗
+  Micro           208,555   0.517±0.021   0.471±0.059       no ✗
+  Small         1,206,827   0.680±0.277   0.650±0.303       no ✗
+  Medium        6,352,427   0.823±0.307   0.812±0.325       no ✗
+
+
+======================================================================
+  Exp 07 — Second-Order ToM (shortcut-proof, 3 variants)
+======================================================================
+
+  Experiment A: Zero-shot 2nd-order
+    Seed 1: 2nd=0.142 [A=0.056 B=0.181 C=0.189]
+    Seed 2: 2nd=0.000 [A=0.000 B=0.000 C=0.000]
+    Seed 3: 2nd=0.160 [A=0.256 B=0.043 C=0.182]
+
+  Experiment B: Mixed training (Nano, 2L-16)
+    Seed 1 Step 0: 2nd=0.083 [A=0.000 B=0.000 C=0.250]
+    Seed 1 Step 1000: 2nd=0.350 [A=0.391 B=0.383 C=0.276]
+    Seed 1 Step 2000: 2nd=1.000 [A=1.000 B=1.000 C=1.000]
+    Seed 1 Step 3000: 2nd=1.000 [A=1.000 B=1.000 C=1.000]
+    Seed 2 Step 0: 2nd=0.000 [A=0.000 B=0.000 C=0.000]
+    Seed 2 Step 1000: 2nd=0.762 [A=0.590 B=0.905 C=0.791]
+    Seed 2 Step 2000: 2nd=0.910 [A=0.729 B=1.000 C=1.000]
+    Seed 2 Step 3000: 2nd=1.000 [A=1.000 B=1.000 C=1.000]
+    Seed 3 Step 0: 2nd=0.081 [A=0.174 B=0.068 C=0.000]
+    Seed 3 Step 1000: 2nd=0.509 [A=0.283 B=0.763 C=0.481]
+    Seed 3 Step 2000: 2nd=0.824 [A=0.473 B=1.000 C=1.000]
+    Seed 3 Step 3000: 2nd=1.000 [A=1.000 B=1.000 C=1.000]
+
+  Experiment C: Mixed training (Medium, 8L-256)
+    Seed 1 Step 0: 2nd=0.000 [A=0.000 B=0.000 C=0.000]
+    Seed 1 Step 2000: 2nd=1.000 [A=1.000 B=1.000 C=1.000]
+    Seed 1 Step 4000: 2nd=1.000 [A=1.000 B=1.000 C=1.000]
+    Seed 1 Step 6000: 2nd=1.000 [A=1.000 B=1.000 C=1.000]
+    Seed 2 Step 0: 2nd=0.000 [A=0.000 B=0.000 C=0.000]
+    Seed 2 Step 2000: 2nd=1.000 [A=1.000 B=1.000 C=1.000]
+    Seed 2 Step 4000: 2nd=1.000 [A=1.000 B=1.000 C=1.000]
+    Seed 2 Step 6000: 2nd=0.605 [A=0.600 B=0.660 C=0.554]
+    Seed 3 Step 0: 2nd=0.000 [A=0.000 B=0.000 C=0.000]
+    Seed 3 Step 2000: 2nd=1.000 [A=1.000 B=1.000 C=1.000]
+    Seed 3 Step 4000: 2nd=1.000 [A=1.000 B=1.000 C=1.000]
+    Seed 3 Step 6000: 2nd=1.000 [A=1.000 B=1.000 C=1.000]
+
+  ✓ 07 complete (00:22:52)
+
+======================================================================
+EXPERIMENT 07 — Second-Order ToM
+======================================================================
+  Condition               Q2(2nd-order)  Q1(1st-order)  Variants [A / B / C]
+  --------------------------------------------------------------------
+  zero_shot                      0.101         0.066  [0.104 / 0.075 / 0.124]
+  mixed_small                    1.000         1.000  [1.000 / 1.000 / 1.000]
+  mixed_medium                   1.000         1.000  [1.000 / 1.000 / 1.000]
+
+  Random chance = 0.333 (for both Q1 and Q2)
+
+  TrueBelief control (Variant T — both agents present):
+  Condition                   TB Q2      TB Q1  (should be high if model tracks presence)
+  ----------------------------------------------
+  zero_shot                   0.070      0.066
+  mixed_small                 1.000      1.000
+  mixed_medium                1.000      1.000
+
+======================================================================
+  Exp 08 — Mechanistic: Linear Probing + Attention Analysis
+======================================================================
+  Training Transformer_1L for mechanistic analysis...
+  Step      0: FB=0.060  TB=0.000  (0s)
+  Step    500: FB=0.496  TB=0.282  (3s)
+  Step   1000: FB=1.000  TB=0.816  (6s)
+  Step   1500: FB=1.000  TB=0.827  (9s)
+  Step   2000: FB=1.000  TB=0.761  (12s)
+  Step   2500: FB=1.000  TB=0.791  (15s)
+  Step   3000: FB=1.000  TB=0.845  (18s)
+  Final: FB=1.000 TB=0.756
+
+  Building probe dataset (500 stories)...
+
+  Linear Probing Results:
+  Checkpoint                 Belief Type    Answer ID
+  ----------------------------------------------------
+  embedding                        1.000        0.254
+  layer0_post_attn                 1.000        0.432
+  layer0_post_mlp                  1.000        0.494
+
+  Baselines: type=0.500, answer=0.250
+
+  Aggregating attention (50 stories x 2 types)...
+
+  Attention from Q: token by category:
+  Head 0:
+    departure      : FB=0.0375  TB=nan
+    move_action    : FB=0.0277  TB=0.0367
+    stay_action    : FB=0.0000  TB=0.0513
+  Head 1:
+    departure      : FB=0.0467  TB=nan
+    move_action    : FB=0.0319  TB=0.0154
+    stay_action    : FB=0.0000  TB=0.0168
+
+  Running positional probing...
+  Belief info first reliably encoded at position: 8
+
+  Running head ablation (mean ablation, Vig et al. 2020)...
+  Head 0 ablated: FB 1.000->0.378 (drop=+0.622)  TB 0.804->0.752 (drop=+0.053)
+  Head 1 ablated: FB 1.000->0.425 (drop=+0.575)  TB 0.804->0.197 (drop=+0.607)
+
+  Head Ablation Summary (accuracy drop when head ablated):
+  Head        FB drop    TB drop
+  ----------------------------------------------------
+  Head 0        +0.622     +0.053
+  Head 1        +0.575     +0.607
+  Saved positional probe data to results/exp08_pos_accs.json
+
+  ✓ 08 complete (00:00:22)
+
+  NOTE: Exp 09 takes ~4-5 hours on M4 (Large model).
+  Use --skip 09 to skip, or --from 10 to resume after.
+
+======================================================================
+  Exp 09 — Scaling: Nano (12k) → Large (10M)
+======================================================================
+
+--- F1: Shortcut Vulnerability ---
+
+  F1 — Nano (8,747 params)
+    Seed 1 early exit step 1000: rate=1.000
+    Seed 1: shortcut rate=1.000
+    Seed 2 early exit step 1000: rate=1.000
+    Seed 2: shortcut rate=1.000
+    Seed 3 early exit step 1000: rate=1.000
+    Seed 3: shortcut rate=1.000
+  → Mean=1.000 ± 0.000
+
+  F1 — Micro (208,555 params)
+    Seed 1 early exit step 1000: rate=1.000
+    Seed 1: shortcut rate=1.000
+    Seed 2 early exit step 1000: rate=1.000
+    Seed 2: shortcut rate=1.000
+    Seed 3 early exit step 1000: rate=1.000
+    Seed 3: shortcut rate=1.000
+  → Mean=1.000 ± 0.000
+
+  F1 — Small (1,206,827 params)
+    Seed 1 early exit step 1000: rate=1.000
+    Seed 1: shortcut rate=1.000
+    Seed 2 early exit step 1000: rate=1.000
+    Seed 2: shortcut rate=1.000
+    Seed 3 early exit step 1000: rate=1.000
+    Seed 3: shortcut rate=1.000
+  → Mean=1.000 ± 0.000
+
+  F1 — Medium (6,352,427 params)
+    Seed 1 early exit step 1000: rate=1.000
+    Seed 1: shortcut rate=1.000
+    Seed 2 early exit step 1000: rate=1.000
+    Seed 2: shortcut rate=1.000
+    Seed 3 early exit step 1000: rate=1.000
+    Seed 3: shortcut rate=1.000
+  → Mean=1.000 ± 0.000
+
+  F1 — Large (37,897,259 params)
+    Seed 1 early exit step 1000: rate=1.000
+    Seed 1: shortcut rate=1.000
+    Seed 2 early exit step 1000: rate=1.000
+    Seed 2: shortcut rate=1.000
+    Seed 3 early exit step 1000: rate=1.000
+    Seed 3: shortcut rate=1.000
+  → Mean=1.000 ± 0.000
+
+--- F2: Differential Grokking (1L across scales) ---
+
+  F2 — Nano-1L (5,467 params)
+    Seed 1: TB@  1100  FB@  1200  gap=   +100
+    Seed 2: TB@  3000  FB@  2900  gap=   -100
+    Seed 3: TB@  1600  FB@  1100  gap=   -500
+    Seed 4: TB@  3000  FB@  3000  gap=     +0
+    Seed 5: TB@  2400  FB@  2400  gap=     +0
+    → Mean: -100 ± 235  t-test p=0.803 n.s.  Wilcoxon p=0.875 n.s.  d=-0.43 ✓
+
+  F2 — Micro-1L (58,603 params)
+    Seed 1: TB@   400  FB@   400  gap=     +0
+    Seed 2: TB@   400  FB@   300  gap=   -100
+    Seed 3: TB@  4400  FB@  4400  gap=     +0
+    Seed 4: TB@  5000  FB@  4100  gap=   -900
+    Seed 5: TB@  5000  FB@  1900  gap=  -3100
+    → Mean: -820 ± 1329  t-test p=0.880 n.s.  Wilcoxon p=1.000 n.s.  d=-0.62 ✓
+
+  F2 — Small-1L (215,467 params)
+    Seed 1: TB@  8000  FB@  8000  gap=     +0
+    Seed 2: TB@  8000  FB@  8000  gap=     +0
+    Seed 3: TB@  8000  FB@  1400  gap=  -6600
+    Seed 4: TB@   300  FB@   400  gap=   +100
+    Seed 5: TB@   200  FB@   200  gap=     +0
+    → Mean: -1300 ± 2963  t-test p=0.809 n.s.  Wilcoxon p=0.750 n.s.  d=-0.44 ✓
+
+  F2 — Medium-1L (824,107 params)
+    Seed 1: TB@   500  FB@   500  gap=     +0
+    Seed 2: TB@ 10000  FB@ 10000  gap=     +0
+    Seed 3: TB@ 10000  FB@  1400  gap=  -8600
+    Seed 4: TB@   300  FB@   400  gap=   +100
+    Seed 5: TB@   400  FB@   400  gap=     +0
+    → Mean: -1700 ± 3857  t-test p=0.810 n.s.  Wilcoxon p=0.750 n.s.  d=-0.44 ✓
+
+  F2 — Large-1L (3,221,035 params)
+    Seed 1: TB@ 10700  FB@ 15000  gap=  +4300
+    Seed 2: TB@  6700  FB@  6700  gap=     +0
+    Seed 3: TB@ 15000  FB@  1400  gap= -13600
+    Seed 4: TB@ 15000  FB@ 15000  gap=     +0
+    Seed 5: TB@   200  FB@   200  gap=     +0
+    → Mean: -1860 ± 6822  t-test p=0.712 n.s.  Wilcoxon p=0.750 n.s.  d=-0.27 ✓
+
+--- F3: 4-char Phase Transition ---
+
+  F3 — Nano
+    Seed 1 FINAL: FB=0.488 TB=0.437
+    Seed 2 FINAL: FB=0.505 TB=0.434
+    Seed 3 FINAL: FB=0.558 TB=0.459
+  → Mean FB=0.517 TB=0.443 not solved ✗
+
+  F3 — Micro
+    Seed 1 Step 3000: FB=0.481 TB=0.438
+    Seed 1 FINAL: FB=0.466 TB=0.504
+    Seed 2 Step 3000: FB=0.525 TB=0.389
+    Seed 2 FINAL: FB=0.435 TB=0.518
+    Seed 3 Step 3000: FB=0.505 TB=0.468
+    Seed 3 FINAL: FB=0.584 TB=0.510
+  → Mean FB=0.495 TB=0.511 not solved ✗
+
+  F3 — Small
+    Seed 1 Step 3000: FB=0.481 TB=0.443
+    Seed 1 Step 6000: FB=0.510 TB=0.490
+    Seed 1 FINAL: FB=0.523 TB=0.478
+    Seed 2 Step 3000: FB=0.515 TB=0.449
+    Seed 2 Step 6000: FB=0.565 TB=0.473
+    Seed 2 FINAL: FB=0.538 TB=0.573
+    Seed 3 Step 3000: FB=1.000 TB=1.000
+    Seed 3 Step 6000: FB=1.000 TB=1.000
+    Seed 3 FINAL: FB=1.000 TB=1.000
+  → Mean FB=0.687 TB=0.684 not solved ✗
+
+  F3 — Medium
+    Seed 1 Step 3000: FB=0.481 TB=0.443
+    Seed 1 Step 6000: FB=0.851 TB=0.813
+    Seed 1 Step 9000: FB=0.818 TB=0.812
+    Seed 1 FINAL: FB=0.858 TB=0.825
+    Seed 2 Step 3000: FB=0.515 TB=0.409
+    Seed 2 Step 6000: FB=0.554 TB=0.507
+    Seed 2 Step 9000: FB=0.508 TB=0.560
+    Seed 2 FINAL: FB=0.481 TB=0.516
+    Seed 3 Step 3000: FB=0.524 TB=0.453
+    Seed 3 Step 6000: FB=1.000 TB=1.000
+    Seed 3 Step 9000: FB=1.000 TB=1.000
+    Seed 3 FINAL: FB=1.000 TB=1.000
+  → Mean FB=0.780 TB=0.780 not solved ✗
+
+  F3 — Large
+    Seed 1 Step 3000: FB=0.840 TB=0.887
+    Seed 1 Step 6000: FB=1.000 TB=1.000
+    Seed 1 Step 9000: FB=1.000 TB=1.000
+    Seed 1 Step 12000: FB=1.000 TB=1.000
+    Seed 1 FINAL: FB=1.000 TB=1.000
+    Seed 2 Step 3000: FB=0.802 TB=0.848
+    Seed 2 Step 6000: FB=1.000 TB=1.000
+    Seed 2 Step 9000: FB=1.000 TB=1.000
+    Seed 2 Step 12000: FB=1.000 TB=1.000
+    Seed 2 FINAL: FB=1.000 TB=1.000
+    Seed 3 Step 3000: FB=1.000 TB=1.000
+    Seed 3 Step 6000: FB=1.000 TB=1.000
+    Seed 3 Step 9000: FB=1.000 TB=1.000
+    Seed 3 Step 12000: FB=1.000 TB=1.000
+    Seed 3 FINAL: FB=1.000 TB=1.000
+  → Mean FB=1.000 TB=1.000 SOLVED ✓
+
+===========================================================================
+EXPERIMENT 09 — SCALING SUMMARY
+===========================================================================
+  Scale              Params   F1:Shortcut         F2:Gap(p)    F3:4char
+  ----------------------------------------------------------------------
+  Nano                8,747         1.000       0.517
+    F2: gap=-100±235  t-test p=0.803n.s.  Wilcoxon p=0.875n.s.  d=-0.43
+  Micro             208,555         1.000       0.495
+    F2: gap=-820±1329  t-test p=0.880n.s.  Wilcoxon p=1.000n.s.  d=-0.62
+  Small           1,206,827         1.000       0.687
+    F2: gap=-1300±2963  t-test p=0.809n.s.  Wilcoxon p=0.750n.s.  d=-0.44
+  Medium          6,352,427         1.000       0.780
+    F2: gap=-1700±3857  t-test p=0.810n.s.  Wilcoxon p=0.750n.s.  d=-0.44
+  Large          37,897,259         1.000       1.000
+    F2: gap=-1860±6822  t-test p=0.712n.s.  Wilcoxon p=0.750n.s.  d=-0.27
+
+      = TB-before-FB is a capacity sweet spot, not universal
+      (t-test, Wilcoxon, Cohen's d all reported for consistency with Exp04)
+  Saved: /Users/kavyansh/Documents/DataScienceCourse/tiny_tom/src/../results/exp09_scaling.png
+
+  ✓ 09 complete (04:16:15)
+
+======================================================================
+  Exp 10 — Real ToMi Benchmark (Le et al. 2019)
+======================================================================
+
+============================================================
+EXPERIMENT 10 — Real ToMi Benchmark
+============================================================
+  Loaded train: 5994 stories
+  Loaded val: 5994 stories
+  Loaded test: 5994 stories
+
+  Real ToMi test set (FB n=3996, TB n=1998):
+    FalseBelief — first=0.412  last=0.559
+    TrueBelief  — first=0.236  last=0.745
+
+  Training on real ToMi train set (3 seeds):
+  Pre-tokenising all stories to fix vocabulary...
+  Vocabulary size after ToMi tokenisation: 206
+  Seed 1: training on real ToMi...
+    Final on real ToMi: FB=0.557 TB=0.607
+  Seed 2: training on real ToMi...
+    Final on real ToMi: FB=0.509 TB=0.554
+  Seed 3: training on real ToMi...
+    Final on real ToMi: FB=0.527 TB=0.522
+
+  ✓ 10 complete (00:01:04)
+
+======================================================================
+  Exp 11 — Hi-ToM Benchmark (Wu et al. 2023)
+======================================================================
+
+============================================================
+EXPERIMENT 11 — Hi-ToM Benchmark
+============================================================
+  Loaded Hi-ToM_data.json: 1200 examples
+
+  Hi-ToM (all data) (n=1190):
+    first=0.511  mid=0.192  last=0.085
+    Max heuristic=0.511 (SHORTCUT ✗)
+    Question types: {'2nd_order': 720, 'reality': 480}
+
+  ✓ 11 complete (00:00:00)
+
+=================================================================
+BENCHMARK SHORTCUT COMPARISON
+=================================================================
+  Shortcut = first-container prediction rate on FalseBelief
+  Random baseline = 0.333 (3 containers, uniform)
+
+  Benchmark                             Shortcut Rate  Note
+  -----------------------------------------------------------------
+  Naive (broken baseline)                       1.000  
+  Real ToMi (Le et al. 2019)                    0.412  
+  Hi-ToM (Wu et al. 2023)                       0.511  
+  Fixed format                              0.333  
+
+  Real benchmarks show 0.412 >> 0.333 -> all prior results affected.
+  Saved: /Users/kavyansh/Documents/DataScienceCourse/tiny_tom/src/../results/exp10_11_benchmark_comparison.png
+
+======================================================================
+  ALL EXPERIMENTS COMPLETE — Total time: 05:34:47
+======================================================================
+  FINDINGS SUMMARY (from this run):
+  01  Fixed dataset FB first=0.348 mid=0.334
+  02  Naive shortcut rate=1.000  Fixed shortcut rate=0.320
+  04  Transformer_1L: mean_gap=-180 p=0.756 n.s. d=-0.23
+  04  Transformer_2L: mean_gap=-100 p=0.826 n.s. d=-0.31
+  04  LSTM_2L: mean_gap=90 p=0.005 ** d=1.03

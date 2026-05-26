@@ -1,0 +1,237 @@
+{
+  "01": {
+    "fixed": {
+      "fb": {
+        "first": 0.348,
+        "mid": 0.334,
+        "last": 0.0
+      },
+      "status": "clean"
+    },
+    "naive": {
+      "fb": {
+        "first": 1.0,
+        "mid": 0.0,
+        "last": 0.0
+      },
+      "status": "shortcut"
+    },
+    "4char": {
+      "fb": {
+        "first": 0.317,
+        "mid": 0.343,
+        "last": 0.0
+      },
+      "status": "clean"
+    },
+    "2nd_order_q2": {
+      "first": 0.333,
+      "mid": 0.312,
+      "last": 0.333,
+      "status": "clean"
+    }
+  },
+  "02": {
+    "Transformer_1L": {
+      "final_fb": [
+        1.0,
+        0.897,
+        0.788
+      ],
+      "final_tb": [
+        0.793,
+        1.0,
+        0.823
+      ]
+    },
+    "Transformer_2L": {
+      "final_fb": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "final_tb": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "LSTM_2L": {
+      "final_fb": [
+        1.0,
+        1.0,
+        0.989
+      ],
+      "final_tb": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "shortcut_comparison": {
+      "naive": {
+        "shortcut_rate": 1.0,
+        "rate_std": 0.0,
+        "fb_mean": 0.131,
+        "tb_mean": 0.109
+      },
+      "fixed": {
+        "shortcut_rate": 0.32,
+        "rate_std": 0.018,
+        "fb_mean": 1.0,
+        "tb_mean": 1.0
+      }
+    }
+  },
+  "03": {
+    "Baseline": {
+      "fb": 1.0,
+      "tb": 1.0
+    },
+    "Noisy": {
+      "fb": 0.27,
+      "tb": 0.163
+    },
+    "OOD_sleeps": {
+      "fb": 0.978,
+      "tb": 1.0
+    },
+    "OOD_exits": {
+      "fb": 1.0,
+      "tb": 1.0
+    }
+  },
+  "04": {
+    "Transformer_1L": {
+      "mean_gap": -180,
+      "sd": 789,
+      "p_ttest": 0.756,
+      "p_wilcoxon": 0.582,
+      "d": -0.23,
+      "sig": "n.s."
+    },
+    "Transformer_2L": {
+      "mean_gap": -100,
+      "sd": 320,
+      "p_ttest": 0.826,
+      "p_wilcoxon": 0.812,
+      "d": -0.31,
+      "sig": "n.s."
+    },
+    "LSTM_2L": {
+      "mean_gap": 90,
+      "sd": 88,
+      "p_ttest": 0.005,
+      "p_wilcoxon": 0.016,
+      "d": 1.03,
+      "sig": "**"
+    }
+  },
+  "05": {
+    "mean_fb_drop": 0.034,
+    "drop_sd": 0.024,
+    "p_ttest": 0.065,
+    "sig": "n.s.",
+    "interpretation": "No meaningful cultural bias detected"
+  },
+  "06": {
+    "Nano": {
+      "solved": false,
+      "fb_mean": 0.501,
+      "tb_mean": 0.434
+    },
+    "Micro": {
+      "solved": false,
+      "fb_mean": 0.517,
+      "tb_mean": 0.471
+    },
+    "Small": {
+      "solved": false,
+      "fb_mean": 0.68,
+      "tb_mean": 0.65
+    },
+    "Medium": {
+      "solved": false,
+      "fb_mean": 0.823,
+      "tb_mean": 0.812
+    }
+  },
+  "07": {
+    "zero_shot": {
+      "Q2": 0.101,
+      "Q1": 0.066,
+      "Variant_T_Q2": 0.07
+    },
+    "mixed_small": {
+      "Q2": 1.0,
+      "Q1": 1.0
+    },
+    "mixed_medium": {
+      "Q2": 1.0,
+      "Q1": 1.0
+    }
+  },
+  "08": {
+    "probing": {
+      "embedding": {
+        "type_acc": 1.0,
+        "ans_acc": 0.254
+      },
+      "layer0_post_attn": {
+        "type_acc": 1.0,
+        "ans_acc": 0.432
+      },
+      "layer0_post_mlp": {
+        "type_acc": 1.0,
+        "ans_acc": 0.494
+      }
+    },
+    "ablation": {
+      "method": "mean_ablation_vig_2020",
+      "head_0": {
+        "fb_drop": 0.622,
+        "tb_drop": 0.053,
+        "role": "FB_specialist"
+      },
+      "head_1": {
+        "fb_drop": 0.575,
+        "tb_drop": 0.607,
+        "role": "general"
+      }
+    },
+    "positional_probing": {
+      "emergence_position": 8
+    }
+  },
+  "09": {
+    "F1_shortcut": {
+      "Nano": 1.0,
+      "Micro": 1.0,
+      "Small": 1.0,
+      "Medium": 1.0,
+      "Large": 1.0
+    },
+    "F2_grokking": "all_n.s.",
+    "F3_4char": {
+      "Nano": false,
+      "Micro": false,
+      "Small": false,
+      "Medium": false,
+      "Large": true
+    }
+  },
+  "10": {
+    "tomi_first_container_rate": 0.412,
+    "deterministic": true
+  },
+  "11": {
+    "hitom_first_container_rate": 0.511,
+    "deterministic": true
+  },
+  "metadata": {
+    "source": "run_log_final_canonical.txt",
+    "date": "2025-05-25",
+    "device": "Apple M-series MPS",
+    "runtime": "05:34:47"
+  }
+}

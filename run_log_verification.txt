@@ -1,0 +1,106 @@
+  Device: Apple M-series MPS
+=================================================================
+  ToMForge Generator Verification (n=2000)
+=================================================================
+
+[1] src/data.py — experimental generator (n=2000)
+
+  ── ToMForge Shortcut Verification Suite ──────────────────
+  Stories: 2000  |  Mode: controlled  |  Format: fixed
+
+  ✓ PASS  Position Heuristic (first=0.330, mid=0.670, last=0.000)
+           first-container rate near chance (0.333)
+  ✓ PASS  Story Length Bias (max Cohen's d=0.18 (threshold: d<0.50, Cohen 1988))
+           story length effect size negligible-to-small (Cohen 1988)
+  ✓ PASS  Container Recency Bias (recency rate=0.000, p=1.0000)
+           last-mentioned container not predictive of answer (one-sided p=1.000)
+  ✓ PASS  Character Name Correlation (chi-squared p=1.00)
+           no character name systematically tied to answer
+  ✓ PASS  Verb Cue → Answer (max answer-prediction acc=0.275, chance=0.250)
+           no word predicts answer container
+  ✓ PASS  N-gram BoW → Answer (CV accuracy=0.256, chance=0.250)
+           linear model cannot predict answer from text
+
+  ══════════════════════════════════════════
+  ✓ CERTIFIED SHORTCUT-FREE (6/6 tests passed)
+  ══════════════════════════════════════════
+
+[2] tomforge/generate.py — controlled mode (n=2000)
+
+  ── ToMForge Shortcut Verification Suite ──────────────────
+  Stories: 2000  |  Mode: controlled  |  Format: fixed
+
+  ✓ PASS  Position Heuristic (first=0.313, mid=0.687, last=0.000)
+           first-container rate near chance (0.333)
+  ✓ PASS  Story Length Bias (max Cohen's d=0.03 (threshold: d<0.50, Cohen 1988))
+           story length effect size negligible-to-small (Cohen 1988)
+  ✓ PASS  Container Recency Bias (recency rate=0.000, p=1.0000)
+           last-mentioned container not predictive of answer (one-sided p=1.000)
+  ✓ PASS  Character Name Correlation (chi-squared p=1.00)
+           no character name systematically tied to answer
+  ✓ PASS  Verb Cue → Answer (max answer-prediction acc=0.274, chance=0.250)
+           no word predicts answer container
+  ✓ PASS  N-gram BoW → Answer (CV accuracy=0.233, chance=0.250)
+           linear model cannot predict answer from text
+
+  ══════════════════════════════════════════
+  ✓ CERTIFIED SHORTCUT-FREE (6/6 tests passed)
+  ══════════════════════════════════════════
+
+[3] tomforge/generate.py — natural mode (n=2000)
+
+  ── ToMForge Shortcut Verification Suite ──────────────────
+  Stories: 2000  |  Mode: natural  |  Format: fixed
+
+  ✓ PASS  Position Heuristic (first=0.317, mid=0.683, last=0.000)
+           first-container rate near chance (0.333)
+  ✓ PASS  Story Length Bias (max Cohen's d=0.17 (threshold: d<0.50, Cohen 1988))
+           story length effect size negligible-to-small (Cohen 1988)
+  ✓ PASS  Container Recency Bias (recency rate=0.000, p=1.0000)
+           last-mentioned container not predictive of answer (one-sided p=1.000)
+  ✓ PASS  Character Name Correlation (chi-squared p=1.00)
+           no character name systematically tied to answer
+  ✓ PASS  Verb Cue → Answer (max answer-prediction acc=0.138, chance=0.100)
+           no word predicts answer container
+  ✓ PASS  N-gram BoW → Answer (CV accuracy=0.100, chance=0.100)
+           linear model cannot predict answer from text
+
+  ══════════════════════════════════════════
+  ✓ CERTIFIED SHORTCUT-FREE (6/6 tests passed)
+  ══════════════════════════════════════════
+
+[4] tomforge/generate.py — 2nd-order (n=2000)
+
+  ── ToMForge Shortcut Verification Suite ──────────────────
+  Stories: 2000  |  Mode: controlled  |  Format: fixed
+
+  ✓ PASS  Position Heuristic (first=0.344, mid=0.000, last=0.656)
+           first-container rate near chance (0.333)
+  ✓ PASS  Story Length Bias (max Cohen's d=0.13 (threshold: d<0.50, Cohen 1988))
+           story length effect size negligible-to-small (Cohen 1988)
+  ✗ FAIL  Container Recency Bias (recency rate=0.656, p=0.0000)
+           recency bias detected (rate=0.656, p=0.0000)
+  ✓ PASS  Character Name Correlation (chi-squared p=1.00)
+           no character name systematically tied to answer
+  ✓ PASS  Verb Cue → Answer (max answer-prediction acc=0.279, chance=0.250)
+           no word predicts answer container
+  ✓ PASS  N-gram BoW → Answer (CV accuracy=0.227, chance=0.250)
+           linear model cannot predict answer from text
+
+  ══════════════════════════════════════════
+  ✗ WARNING: 1/6 tests failed.
+  ══════════════════════════════════════════
+
+  2nd-order recency rate: 0.656
+  This is structural (converges to 0.667 at all sample sizes).
+  The suite correctly identifies this as a shortcut.
+
+[5] Sample size sensitivity (src/data.py)
+         n    pass     first
+  ────────────────────────────
+       100   3/6     0.407
+       500   6/6     0.382
+      1000   6/6     0.357
+      2000   6/6     0.330
+
+=================================================================

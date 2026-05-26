@@ -1,0 +1,897 @@
+Ollama: OK
+
+Progress: 0/72 seeds complete
+
+
+============================================================
+MODEL: llama3.1:8b
+============================================================
+
+  Condition: naive_direct  Seed: 1/3
+      [naive_direct] 20/100 — FB=1.000 TB=0.000 unk=0 ✗
+      [naive_direct] 40/100 — FB=1.000 TB=0.000 unk=0 ✗
+      [naive_direct] 60/100 — FB=1.000 TB=0.000 unk=0 ✓
+      [naive_direct] 80/100 — FB=1.000 TB=0.000 unk=0 ✗
+      [naive_direct] 100/100 — FB=1.000 TB=0.000 unk=0 ✗
+    → FB=1.000  TB=0.000  unknown=0/100 (0.0%)
+
+  Condition: naive_direct  Seed: 2/3
+      [naive_direct] 20/100 — FB=1.000 TB=0.000 unk=0 ✗
+      [naive_direct] 40/100 — FB=1.000 TB=0.000 unk=0 ✓
+      [naive_direct] 60/100 — FB=1.000 TB=0.000 unk=0 ✗
+      [naive_direct] 80/100 — FB=1.000 TB=0.000 unk=0 ✓
+      [naive_direct] 100/100 — FB=1.000 TB=0.000 unk=0 ✗
+    → FB=1.000  TB=0.000  unknown=0/100 (0.0%)
+
+  Condition: naive_direct  Seed: 3/3
+      [naive_direct] 20/100 — FB=1.000 TB=0.000 unk=0 ✓
+      [naive_direct] 40/100 — FB=1.000 TB=0.000 unk=0 ✓
+      [naive_direct] 60/100 — FB=1.000 TB=0.000 unk=0 ✓
+      [naive_direct] 80/100 — FB=1.000 TB=0.000 unk=0 ✗
+      [naive_direct] 100/100 — FB=1.000 TB=0.000 unk=0 ✗
+    → FB=1.000  TB=0.000  unknown=0/100 (0.0%)
+
+  Condition: naive_cot  Seed: 1/3
+      [naive_cot] 20/100 — FB=0.923 TB=0.000 unk=0 ✗
+      [naive_cot] 40/100 — FB=0.870 TB=0.000 unk=0 ✗
+      [naive_cot] 60/100 — FB=0.865 TB=0.043 unk=0 ✓
+      [naive_cot] 80/100 — FB=0.898 TB=0.032 unk=0 ✗
+      [naive_cot] 100/100 — FB=0.902 TB=0.077 unk=0 ✗
+    → FB=0.902  TB=0.077  unknown=0/100 (0.0%)
+
+  Condition: naive_cot  Seed: 2/3
+      [naive_cot] 20/100 — FB=1.000 TB=0.091 unk=0 ✗
+      [naive_cot] 40/100 — FB=0.938 TB=0.083 unk=0 ✓
+      [naive_cot] 60/100 — FB=0.920 TB=0.086 unk=0 ✓
+      [naive_cot] 80/100 — FB=0.939 TB=0.064 unk=0 ✓
+      [naive_cot] 100/100 — FB=0.907 TB=0.053 unk=0 ✗
+    → FB=0.907  TB=0.053  unknown=0/100 (0.0%)
+
+  Condition: naive_cot  Seed: 3/3
+      [naive_cot] 20/100 — FB=0.917 TB=0.000 unk=0 ✓
+      [naive_cot] 40/100 — FB=0.944 TB=0.045 unk=0 ✓
+      [naive_cot] 60/100 — FB=0.968 TB=0.034 unk=0 ✓
+      [naive_cot] 80/100 — FB=0.951 TB=0.026 unk=0 ✗
+      [naive_cot] 100/100 — FB=0.938 TB=0.058 unk=0 ✓
+    → FB=0.938  TB=0.058  unknown=0/100 (0.0%)
+
+  Condition: fixed_direct  Seed: 1/3
+      [fixed_direct] 20/100 — FB=1.000 TB=0.000 unk=0 ✗
+      [fixed_direct] 40/100 — FB=1.000 TB=0.000 unk=0 ✓
+      [fixed_direct] 60/100 — FB=1.000 TB=0.000 unk=0 ✓
+      [fixed_direct] 80/100 — FB=1.000 TB=0.000 unk=0 ✓
+      [fixed_direct] 100/100 — FB=1.000 TB=0.000 unk=0 ✓
+    → FB=1.000  TB=0.000  unknown=0/100 (0.0%)
+
+  Condition: fixed_direct  Seed: 2/3
+      [fixed_direct] 20/100 — FB=0.889 TB=0.000 unk=0 ✗
+      [fixed_direct] 40/100 — FB=0.957 TB=0.000 unk=0 ✓
+      [fixed_direct] 60/100 — FB=0.971 TB=0.000 unk=0 ✗
+      [fixed_direct] 80/100 — FB=0.933 TB=0.000 unk=0 ✓
+      [fixed_direct] 100/100 — FB=0.945 TB=0.000 unk=0 ✗
+    → FB=0.945  TB=0.000  unknown=0/100 (0.0%)
+
+  Condition: fixed_direct  Seed: 3/3
+      [fixed_direct] 20/100 — FB=1.000 TB=0.000 unk=0 ✗
+      [fixed_direct] 40/100 — FB=1.000 TB=0.000 unk=0 ✓
+      [fixed_direct] 60/100 — FB=1.000 TB=0.000 unk=0 ✓
+      [fixed_direct] 80/100 — FB=1.000 TB=0.000 unk=0 ✗
+      [fixed_direct] 100/100 — FB=1.000 TB=0.000 unk=0 ✓
+    → FB=1.000  TB=0.000  unknown=0/100 (0.0%)
+
+  Condition: fixed_cot  Seed: 1/3
+      [fixed_cot] 20/100 — FB=1.000 TB=0.000 unk=0 ✗
+      [fixed_cot] 40/100 — FB=0.800 TB=0.050 unk=0 ✓
+      [fixed_cot] 60/100 — FB=0.833 TB=0.067 unk=0 ✗
+      [fixed_cot] 80/100 — FB=0.841 TB=0.056 unk=0 ✓
+      [fixed_cot] 100/100 — FB=0.836 TB=0.089 unk=0 ✓
+    → FB=0.836  TB=0.089  unknown=0/100 (0.0%)
+
+  Condition: fixed_cot  Seed: 2/3
+      [fixed_cot] 20/100 — FB=0.778 TB=0.182 unk=0 ✗
+      [fixed_cot] 40/100 — FB=0.783 TB=0.235 unk=0 ✓
+      [fixed_cot] 60/100 — FB=0.771 TB=0.200 unk=0 ✗
+      [fixed_cot] 80/100 — FB=0.778 TB=0.200 unk=0 ✗
+      [fixed_cot] 100/100 — FB=0.764 TB=0.200 unk=0 ✓
+    → FB=0.764  TB=0.200  unknown=0/100 (0.0%)
+
+  Condition: fixed_cot  Seed: 3/3
+      [fixed_cot] 20/100 — FB=0.714 TB=0.154 unk=0 ✗
+      [fixed_cot] 40/100 — FB=0.833 TB=0.227 unk=0 ✗
+      [fixed_cot] 60/100 — FB=0.733 TB=0.167 unk=0 ✗
+      [fixed_cot] 80/100 — FB=0.714 TB=0.211 unk=0 ✗
+      [fixed_cot] 100/100 — FB=0.745 TB=0.222 unk=0 ✓
+    → FB=0.745  TB=0.222  unknown=0/100 (0.0%)
+
+  Condition: tomi_direct  Seed: 1/3
+      ToMi: 100 stories (72 FB, 28 TB)
+      [tomi_direct] 20/100 — FB=0.385 TB=0.714 unk=1 ✗
+      [tomi_direct] 40/100 — FB=0.345 TB=0.727 unk=6 ?
+      [tomi_direct] 60/100 — FB=0.405 TB=0.667 unk=12 ✓
+      [tomi_direct] 80/100 — FB=0.466 TB=0.636 unk=15 ✗
+      [tomi_direct] 100/100 — FB=0.458 TB=0.643 unk=20 ✓
+    → FB=0.458  TB=0.643  unknown=20/100 (20.0%)
+
+  Condition: tomi_direct  Seed: 2/3
+      ToMi: 100 stories (65 FB, 35 TB)
+      [tomi_direct] 20/100 — FB=0.778 TB=0.727 unk=3 ✓
+      [tomi_direct] 40/100 — FB=0.550 TB=0.750 unk=7 ✓
+      [tomi_direct] 60/100 — FB=0.579 TB=0.773 unk=9 ✓
+      [tomi_direct] 80/100 — FB=0.560 TB=0.800 unk=12 ✓
+      [tomi_direct] 100/100 — FB=0.538 TB=0.771 unk=14 ✗
+    → FB=0.538  TB=0.771  unknown=14/100 (14.0%)
+
+  Condition: tomi_direct  Seed: 3/3
+      ToMi: 100 stories (71 FB, 29 TB)
+      [tomi_direct] 20/100 — FB=0.462 TB=0.714 unk=3 ✗
+      [tomi_direct] 40/100 — FB=0.500 TB=0.750 unk=4 ✓
+      [tomi_direct] 60/100 — FB=0.500 TB=0.800 unk=7 ✗
+      [tomi_direct] 80/100 — FB=0.500 TB=0.833 unk=10 ✓
+      [tomi_direct] 100/100 — FB=0.563 TB=0.862 unk=10 ✓
+    → FB=0.563  TB=0.862  unknown=10/100 (10.0%)
+
+  Condition: tomi_cot  Seed: 1/3
+      ToMi: 100 stories (72 FB, 28 TB)
+      [tomi_cot] 20/100 — FB=0.769 TB=0.857 unk=0 ✓
+      [tomi_cot] 40/100 — FB=0.621 TB=0.909 unk=0 ✗
+      [tomi_cot] 60/100 — FB=0.643 TB=0.833 unk=0 ✓
+      [tomi_cot] 80/100 — FB=0.621 TB=0.864 unk=0 ✗
+      [tomi_cot] 100/100 — FB=0.611 TB=0.893 unk=0 ✓
+    → FB=0.611  TB=0.893  unknown=0/100 (0.0%)
+
+  Condition: tomi_cot  Seed: 2/3
+      ToMi: 100 stories (65 FB, 35 TB)
+      [tomi_cot] 20/100 — FB=1.000 TB=0.727 unk=0 ✓
+      [tomi_cot] 40/100 — FB=0.750 TB=0.750 unk=0 ✓
+      [tomi_cot] 60/100 — FB=0.789 TB=0.773 unk=0 ✓
+      [tomi_cot] 80/100 — FB=0.700 TB=0.833 unk=0 ✓
+      [tomi_cot] 100/100 — FB=0.646 TB=0.857 unk=0 ✗
+    → FB=0.646  TB=0.857  unknown=0/100 (0.0%)
+
+  Condition: tomi_cot  Seed: 3/3
+      ToMi: 100 stories (71 FB, 29 TB)
+      [tomi_cot] 20/100 — FB=0.615 TB=0.714 unk=0 ✗
+      [tomi_cot] 40/100 — FB=0.625 TB=0.750 unk=0 ✓
+      [tomi_cot] 60/100 — FB=0.625 TB=0.800 unk=0 ✗
+      [tomi_cot] 80/100 — FB=0.554 TB=0.792 unk=0 ✗
+      [tomi_cot] 100/100 — FB=0.606 TB=0.793 unk=0 ✓
+    → FB=0.606  TB=0.793  unknown=0/100 (0.0%)
+
+  Condition: hitom_direct  Seed: 1/3
+      Hi-ToM: 100 stories (75 FB, 25 TB)
+      [hitom_direct] 20/100 — FB=0.294 TB=0.333 unk=1 ✗
+      [hitom_direct] 40/100 — FB=0.300 TB=0.200 unk=2 ✓
+      [hitom_direct] 60/100 — FB=0.326 TB=0.294 unk=2 ✗
+      [hitom_direct] 80/100 — FB=0.267 TB=0.250 unk=3 ✗
+      [hitom_direct] 100/100 — FB=0.240 TB=0.280 unk=3 ✗
+    → FB=0.240  TB=0.280  unknown=3/100 (3.0%)
+
+  Condition: hitom_direct  Seed: 2/3
+      Hi-ToM: 100 stories (74 FB, 26 TB)
+      [hitom_direct] 20/100 — FB=0.375 TB=0.250 unk=0 ✗
+      [hitom_direct] 40/100 — FB=0.188 TB=0.375 unk=1 ✗
+      [hitom_direct] 60/100 — FB=0.184 TB=0.364 unk=1 ✗
+      [hitom_direct] 80/100 — FB=0.226 TB=0.500 unk=1 ✓
+      [hitom_direct] 100/100 — FB=0.230 TB=0.385 unk=4 ?
+    → FB=0.230  TB=0.385  unknown=4/100 (4.0%)
+
+  Condition: hitom_direct  Seed: 3/3
+      Hi-ToM: 100 stories (68 FB, 32 TB)
+      [hitom_direct] 20/100 — FB=0.429 TB=0.167 unk=1 ?
+      [hitom_direct] 40/100 — FB=0.333 TB=0.231 unk=3 ✓
+      [hitom_direct] 60/100 — FB=0.256 TB=0.294 unk=3 ✗
+      [hitom_direct] 80/100 — FB=0.241 TB=0.364 unk=3 ✗
+      [hitom_direct] 100/100 — FB=0.221 TB=0.281 unk=4 ✗
+    → FB=0.221  TB=0.281  unknown=4/100 (4.0%)
+
+  Condition: hitom_cot  Seed: 1/3
+      Hi-ToM: 100 stories (75 FB, 25 TB)
+      [hitom_cot] 20/100 — FB=0.059 TB=0.000 unk=2 ✗
+      [hitom_cot] 40/100 — FB=0.067 TB=0.100 unk=4 ✗
+      [hitom_cot] 60/100 — FB=0.070 TB=0.118 unk=5 ✗
+      [hitom_cot] 80/100 — FB=0.083 TB=0.100 unk=6 ✗
+      [hitom_cot] 100/100 — FB=0.093 TB=0.120 unk=7 ✗
+    → FB=0.093  TB=0.120  unknown=7/100 (7.0%)
+
+  Condition: hitom_cot  Seed: 2/3
+      Hi-ToM: 100 stories (74 FB, 26 TB)
+      [hitom_cot] 20/100 — FB=0.000 TB=0.250 unk=1 ✗
+      [hitom_cot] 40/100 — FB=0.062 TB=0.250 unk=1 ✗
+      [hitom_cot] 60/100 — FB=0.082 TB=0.273 unk=1 ✗
+      [hitom_cot] 80/100 — FB=0.081 TB=0.222 unk=4 ✗
+      [hitom_cot] 100/100 — FB=0.095 TB=0.192 unk=6 ✗
+    → FB=0.095  TB=0.192  unknown=6/100 (6.0%)
+
+  Condition: hitom_cot  Seed: 3/3
+      Hi-ToM: 100 stories (68 FB, 32 TB)
+      [hitom_cot] 20/100 — FB=0.071 TB=0.167 unk=2 ✗
+      [hitom_cot] 40/100 — FB=0.074 TB=0.308 unk=3 ✗
+      [hitom_cot] 60/100 — FB=0.116 TB=0.235 unk=4 ✗
+      [hitom_cot] 80/100 — FB=0.121 TB=0.182 unk=5 ✗
+      [hitom_cot] 100/100 — FB=0.103 TB=0.156 unk=6 ✗
+    → FB=0.103  TB=0.156  unknown=6/100 (6.0%)
+
+============================================================
+MODEL: gemma4:e4b
+============================================================
+  Condition: naive_direct  Seed: 1/3
+      [naive_direct] 20/100 — FB=1.000 TB=0.143 unk=0 ✗
+      [naive_direct] 40/100 — FB=1.000 TB=0.176 unk=0 ✗
+      [naive_direct] 60/100 — FB=1.000 TB=0.130 unk=0 ✓
+      [naive_direct] 80/100 — FB=1.000 TB=0.097 unk=0 ✗
+      [naive_direct] 100/100 — FB=1.000 TB=0.103 unk=0 ✗
+    -> FB=1.000  TB=0.103  unknown=0/100 (0.0%)
+
+  Condition: naive_direct  Seed: 2/3
+      [naive_direct] 20/100 — FB=1.000 TB=0.000 unk=0 ✗
+      [naive_direct] 40/100 — FB=1.000 TB=0.083 unk=0 ✓
+      [naive_direct] 60/100 — FB=1.000 TB=0.143 unk=0 ✗
+      [naive_direct] 80/100 — FB=1.000 TB=0.191 unk=0 ✓
+      [naive_direct] 100/100 — FB=1.000 TB=0.175 unk=0 ✗
+    -> FB=1.000  TB=0.175  unknown=0/100 (0.0%)
+
+  Condition: naive_direct  Seed: 3/3
+      [naive_direct] 20/100 — FB=1.000 TB=0.000 unk=0 ✓
+      [naive_direct] 40/100 — FB=1.000 TB=0.000 unk=0 ✓
+      [naive_direct] 60/100 — FB=1.000 TB=0.034 unk=0 ✓
+      [naive_direct] 80/100 — FB=1.000 TB=0.077 unk=0 ✗
+      [naive_direct] 100/100 — FB=1.000 TB=0.077 unk=0 ✗
+    -> FB=1.000  TB=0.077  unknown=0/100 (0.0%)
+
+  Condition: naive_cot  Seed: 1/3
+      [naive_cot] 20/100 — FB=0.769 TB=0.857 unk=0 ✓
+      [naive_cot] 40/100 — FB=0.783 TB=0.765 unk=0 ✓
+      [naive_cot] 60/100 — FB=0.757 TB=0.783 unk=0 ✓
+      [naive_cot] 80/100 — FB=0.714 TB=0.710 unk=0 ✓
+      [naive_cot] 100/100 — FB=0.656 TB=0.744 unk=0 ✓
+    -> FB=0.656  TB=0.744  unknown=0/100 (0.0%)
+
+  Condition: naive_cot  Seed: 2/3
+      [naive_cot] 20/100 — FB=0.556 TB=0.727 unk=0 ✓
+      [naive_cot] 40/100 — FB=0.625 TB=0.750 unk=0 ✓
+      [naive_cot] 60/100 — FB=0.600 TB=0.743 unk=0 ✗
+      [naive_cot] 80/100 — FB=0.576 TB=0.723 unk=0 ✗
+      [naive_cot] 100/100 — FB=0.581 TB=0.684 unk=0 ✗
+    -> FB=0.581  TB=0.684  unknown=0/100 (0.0%)
+
+  Condition: naive_cot  Seed: 3/3
+      [naive_cot] 20/100 — FB=0.583 TB=0.250 unk=0 ✗
+      [naive_cot] 40/100 — FB=0.611 TB=0.591 unk=0 ✓
+      [naive_cot] 60/100 — FB=0.581 TB=0.655 unk=0 ✓
+      [naive_cot] 80/100 — FB=0.610 TB=0.692 unk=0 ✓
+      [naive_cot] 100/100 — FB=0.646 TB=0.731 unk=0 ✓
+    -> FB=0.646  TB=0.731  unknown=0/100 (0.0%)
+
+  Condition: fixed_direct  Seed: 1/3
+      [fixed_direct] 20/100 — FB=0.778 TB=0.000 unk=0 ✗
+      [fixed_direct] 40/100 — FB=0.850 TB=0.000 unk=0 ✓
+      [fixed_direct] 60/100 — FB=0.867 TB=0.000 unk=0 ✓
+      [fixed_direct] 80/100 — FB=0.864 TB=0.000 unk=0 ✓
+      [fixed_direct] 100/100 — FB=0.836 TB=0.000 unk=0 ✗
+    -> FB=0.836  TB=0.000  unknown=0/100 (0.0%)
+
+  Condition: fixed_direct  Seed: 2/3
+      [fixed_direct] 20/100 — FB=0.556 TB=0.091 unk=0 ✗
+      [fixed_direct] 40/100 — FB=0.783 TB=0.118 unk=0 ✓
+      [fixed_direct] 60/100 — FB=0.743 TB=0.120 unk=0 ✗
+      [fixed_direct] 80/100 — FB=0.667 TB=0.143 unk=0 ✓
+      [fixed_direct] 100/100 — FB=0.618 TB=0.111 unk=0 ✗
+    -> FB=0.618  TB=0.111  unknown=0/100 (0.0%)
+
+  Condition: fixed_direct  Seed: 3/3
+      [fixed_direct] 20/100 — FB=0.714 TB=0.077 unk=0 ✗
+      [fixed_direct] 40/100 — FB=0.667 TB=0.182 unk=0 ✓
+      [fixed_direct] 60/100 — FB=0.767 TB=0.200 unk=0 ✓
+      [fixed_direct] 80/100 — FB=0.690 TB=0.158 unk=0 ✗
+      [fixed_direct] 100/100 — FB=0.727 TB=0.133 unk=0 ✓
+    -> FB=0.727  TB=0.133  unknown=0/100 (0.0%)
+
+  Condition: fixed_cot  Seed: 1/3
+      [fixed_cot] 20/100 — FB=0.444 TB=0.818 unk=0 ✓
+      [fixed_cot] 40/100 — FB=0.650 TB=0.900 unk=0 ✓
+      [fixed_cot] 60/100 — FB=0.667 TB=0.900 unk=0 ✓
+      [fixed_cot] 80/100 — FB=0.705 TB=0.917 unk=0 ✓
+      [fixed_cot] 100/100 — FB=0.745 TB=0.911 unk=0 ✓
+    -> FB=0.745  TB=0.911  unknown=0/100 (0.0%)
+
+  Condition: fixed_cot  Seed: 2/3
+      [fixed_cot] 20/100 — FB=0.556 TB=0.727 unk=0 ✓
+      [fixed_cot] 40/100 — FB=0.652 TB=0.706 unk=0 ✓
+      [fixed_cot] 60/100 — FB=0.629 TB=0.720 unk=0 ✗
+      [fixed_cot] 80/100 — FB=0.644 TB=0.771 unk=0 ✓
+      [fixed_cot] 100/100 — FB=0.673 TB=0.800 unk=0 ✓
+    -> FB=0.673  TB=0.800  unknown=0/100 (0.0%)
+
+  Condition: fixed_cot  Seed: 3/3
+      [fixed_cot] 20/100 — FB=0.857 TB=1.000 unk=0 ✓
+      [fixed_cot] 40/100 — FB=0.667 TB=0.955 unk=0 ✓
+      [fixed_cot] 60/100 — FB=0.733 TB=0.967 unk=0 ✗
+      [fixed_cot] 80/100 — FB=0.667 TB=0.974 unk=0 ✓
+      [fixed_cot] 100/100 — FB=0.691 TB=0.956 unk=0 ✓
+    -> FB=0.691  TB=0.956  unknown=0/100 (0.0%)
+
+  Condition: tomi_direct  Seed: 1/3
+      ToMi: 100 stories (72 FB, 28 TB)
+      [tomi_direct] 20/100 — FB=0.231 TB=0.571 unk=4 ✗
+      [tomi_direct] 40/100 — FB=0.241 TB=0.545 unk=8 ✗
+      [tomi_direct] 60/100 — FB=0.381 TB=0.556 unk=11 ✓
+      [tomi_direct] 80/100 — FB=0.414 TB=0.545 unk=16 ✗
+      [tomi_direct] 100/100 — FB=0.431 TB=0.536 unk=19 ✓
+    -> FB=0.431  TB=0.536  unknown=19/100 (19.0%)
+
+  Condition: tomi_direct  Seed: 2/3
+      ToMi: 100 stories (65 FB, 35 TB)
+      [tomi_direct] 20/100 — FB=0.556 TB=1.000 unk=2 ✓
+      [tomi_direct] 40/100 — FB=0.500 TB=0.950 unk=4 ✓
+      [tomi_direct] 60/100 — FB=0.526 TB=0.909 unk=9 ✓
+      [tomi_direct] 80/100 — FB=0.520 TB=0.833 unk=10 ✓
+      [tomi_direct] 100/100 — FB=0.538 TB=0.800 unk=10 ✗
+    -> FB=0.538  TB=0.800  unknown=10/100 (10.0%)
+
+  Condition: tomi_direct  Seed: 3/3
+      ToMi: 100 stories (71 FB, 29 TB)
+      [tomi_direct] 20/100 — FB=0.385 TB=0.571 unk=3 ✗
+      [tomi_direct] 40/100 — FB=0.500 TB=0.562 unk=6 ?
+      [tomi_direct] 60/100 — FB=0.475 TB=0.650 unk=9 ✗
+      [tomi_direct] 80/100 — FB=0.518 TB=0.667 unk=10 ✓
+      [tomi_direct] 100/100 — FB=0.549 TB=0.655 unk=11 ✓
+    -> FB=0.549  TB=0.655  unknown=11/100 (11.0%)
+  
+  Condition: tomi_cot  Seed: 1/3
+      ToMi: 100 stories (72 FB, 28 TB)
+      [tomi_cot] 20/100 — FB=0.692 TB=0.714 unk=0 ✓
+      [tomi_cot] 40/100 — FB=0.517 TB=0.818 unk=0 ✗
+      [tomi_cot] 60/100 — FB=0.524 TB=0.833 unk=0 ✓
+      [tomi_cot] 80/100 — FB=0.569 TB=0.864 unk=0 ✗
+      [tomi_cot] 100/100 — FB=0.542 TB=0.893 unk=0 ✓
+    -> FB=0.542  TB=0.893  unknown=0/100 (0.0%)
+
+  Condition: tomi_cot  Seed: 2/3
+      ToMi: 100 stories (65 FB, 35 TB)
+      [tomi_cot] 20/100 — FB=1.000 TB=0.909 unk=0 ✓
+      [tomi_cot] 40/100 — FB=0.750 TB=0.850 unk=0 ✓
+      [tomi_cot] 60/100 — FB=0.789 TB=0.864 unk=0 ✓
+      [tomi_cot] 80/100 — FB=0.660 TB=0.900 unk=0 ✓
+      [tomi_cot] 100/100 — FB=0.662 TB=0.914 unk=0 ✗
+    -> FB=0.662  TB=0.914  unknown=0/100 (0.0%)
+
+  Condition: tomi_cot  Seed: 3/3
+      ToMi: 100 stories (71 FB, 29 TB)
+      [tomi_cot] 20/100 — FB=0.385 TB=0.714 unk=0 ✗
+      [tomi_cot] 40/100 — FB=0.500 TB=0.875 unk=0 ✓
+      [tomi_cot] 60/100 — FB=0.525 TB=0.900 unk=0 ✗
+      [tomi_cot] 80/100 — FB=0.518 TB=0.875 unk=0 ✓
+      [tomi_cot] 100/100 — FB=0.563 TB=0.897 unk=0 ✓
+    -> FB=0.563  TB=0.897  unknown=0/100 (0.0%)
+
+  Condition: hitom_direct  Seed: 1/3
+      Hi-ToM: 100 stories (75 FB, 25 TB)
+      [hitom_direct] 20/100 — FB=0.000 TB=0.000 unk=6 ✗
+      [hitom_direct] 40/100 — FB=0.067 TB=0.200 unk=13 ?
+      [hitom_direct] 60/100 — FB=0.093 TB=0.235 unk=14 ✗
+      [hitom_direct] 80/100 — FB=0.100 TB=0.200 unk=22 ✗
+      [hitom_direct] 100/100 — FB=0.133 TB=0.200 unk=27 ✗
+    -> FB=0.133  TB=0.200  unknown=27/100 (27.0%)
+
+  Condition: hitom_direct  Seed: 2/3
+      Hi-ToM: 100 stories (74 FB, 26 TB)
+      [hitom_direct] 20/100 — FB=0.250 TB=0.250 unk=5 ✗
+      [hitom_direct] 40/100 — FB=0.250 TB=0.250 unk=8 ✗
+      [hitom_direct] 60/100 — FB=0.224 TB=0.182 unk=12 ✗
+      [hitom_direct] 80/100 — FB=0.226 TB=0.222 unk=21 ?
+      [hitom_direct] 100/100 — FB=0.203 TB=0.192 unk=25 ✗
+    -> FB=0.203  TB=0.192  unknown=25/100 (25.0%)
+
+  Condition: hitom_direct  Seed: 3/3
+      Hi-ToM: 100 stories (68 FB, 32 TB)
+      [hitom_direct] 20/100 — FB=0.286 TB=0.000 unk=7 ✓
+      [hitom_direct] 40/100 — FB=0.222 TB=0.154 unk=15 ✓
+      [hitom_direct] 60/100 — FB=0.163 TB=0.235 unk=19 ?
+      [hitom_direct] 80/100 — FB=0.155 TB=0.273 unk=24 ✓
+      [hitom_direct] 100/100 — FB=0.162 TB=0.219 unk=30 ✗
+    -> FB=0.162  TB=0.219  unknown=30/100 (30.0%)
+
+  Condition: hitom_cot  Seed: 1/3
+      Hi-ToM: 100 stories (75 FB, 25 TB)
+      [hitom_cot] 20/100 — FB=0.118 TB=0.000 unk=0 ✗
+      [hitom_cot] 40/100 — FB=0.133 TB=0.200 unk=1 ✗
+      [hitom_cot] 60/100 — FB=0.163 TB=0.235 unk=1 ✗
+      [hitom_cot] 80/100 — FB=0.133 TB=0.250 unk=2 ✗
+      [hitom_cot] 100/100 — FB=0.133 TB=0.280 unk=6 ✗
+    -> FB=0.133  TB=0.280  unknown=6/100 (6.0%)
+
+  Condition: hitom_cot  Seed: 2/3
+      Hi-ToM: 100 stories (74 FB, 26 TB)
+      [hitom_cot] 20/100 — FB=0.125 TB=0.750 unk=0 ✗
+      [hitom_cot] 40/100 — FB=0.094 TB=0.500 unk=0 ✓
+      [hitom_cot] 60/100 — FB=0.102 TB=0.364 unk=2 ✗
+      [hitom_cot] 80/100 — FB=0.113 TB=0.444 unk=3 ✓
+      [hitom_cot] 100/100 — FB=0.108 TB=0.346 unk=4 ✗
+    -> FB=0.108  TB=0.346  unknown=4/100 (4.0%)
+
+  Condition: hitom_cot  Seed: 3/3
+      Hi-ToM: 100 stories (68 FB, 32 TB)
+      [hitom_cot] 20/100 — FB=0.143 TB=0.000 unk=2 ✗
+      [hitom_cot] 40/100 — FB=0.222 TB=0.154 unk=2 ✓
+      [hitom_cot] 60/100 — FB=0.163 TB=0.235 unk=4 ?
+      [hitom_cot] 80/100 — FB=0.138 TB=0.318 unk=4 ✗
+      [hitom_cot] 100/100 — FB=0.147 TB=0.344 unk=5 ✗
+    -> FB=0.147  TB=0.344  unknown=5/100 (5.0%)
+ 
+============================================================
+MODEL: qwen3:8b
+============================================================
+
+  Condition: naive_direct  Seed: 1/3
+      [naive_direct] 20/100 — FB=0.077 TB=1.000 unk=0 ✓
+      [naive_direct] 40/100 — FB=0.087 TB=1.000 unk=0 ✓
+      [naive_direct] 60/100 — FB=0.081 TB=1.000 unk=0 ✓
+      [naive_direct] 80/100 — FB=0.061 TB=1.000 unk=0 ✓
+      [naive_direct] 100/100 — FB=0.082 TB=0.974 unk=0 ✓
+    -> FB=0.082  TB=0.974  unknown=0/100 (0.0%)
+
+  Condition: naive_direct  Seed: 2/3
+      [naive_direct] 20/100 — FB=0.000 TB=1.000 unk=0 ✓
+      [naive_direct] 40/100 — FB=0.000 TB=1.000 unk=0 ✗
+      [naive_direct] 60/100 — FB=0.040 TB=1.000 unk=0 ✓
+      [naive_direct] 80/100 — FB=0.061 TB=0.979 unk=0 ✗
+      [naive_direct] 100/100 — FB=0.047 TB=0.965 unk=0 ✓
+    -> FB=0.047  TB=0.965  unknown=0/100 (0.0%)
+
+  Condition: naive_direct  Seed: 3/3
+      [naive_direct] 20/100 — FB=0.083 TB=0.750 unk=0 ✗
+      [naive_direct] 40/100 — FB=0.056 TB=0.909 unk=0 ✗
+      [naive_direct] 60/100 — FB=0.097 TB=0.931 unk=0 ✗
+      [naive_direct] 80/100 — FB=0.098 TB=0.923 unk=0 ✓
+      [naive_direct] 100/100 — FB=0.083 TB=0.923 unk=0 ✓
+    -> FB=0.083  TB=0.923  unknown=0/100 (0.0%)
+
+  Condition: naive_cot  Seed: 1/3
+      [naive_cot] 20/100 — FB=1.000 TB=0.000 unk=0 ✗
+      [naive_cot] 40/100 — FB=1.000 TB=0.000 unk=0 ✗
+      [naive_cot] 60/100 — FB=1.000 TB=0.000 unk=0 ✓
+      [naive_cot] 80/100 — FB=1.000 TB=0.000 unk=0 ✗
+      [naive_cot] 100/100 — FB=1.000 TB=0.000 unk=0 ✗
+    -> FB=1.000  TB=0.000  unknown=0/100 (0.0%)
+
+  Condition: naive_cot  Seed: 2/3
+      [naive_cot] 20/100 — FB=1.000 TB=0.000 unk=0 ✗
+      [naive_cot] 40/100 — FB=1.000 TB=0.000 unk=0 ✓
+      [naive_cot] 60/100 — FB=1.000 TB=0.029 unk=0 ✗
+      [naive_cot] 80/100 — FB=1.000 TB=0.064 unk=0 ✓
+      [naive_cot] 100/100 — FB=1.000 TB=0.053 unk=0 ✗
+    -> FB=1.000  TB=0.053  unknown=0/100 (0.0%)
+
+  Condition: naive_cot  Seed: 3/3
+      [naive_cot] 20/100 — FB=1.000 TB=0.000 unk=0 ✓
+      [naive_cot] 40/100 — FB=1.000 TB=0.000 unk=0 ✓
+      [naive_cot] 60/100 — FB=1.000 TB=0.000 unk=0 ✓
+      [naive_cot] 80/100 — FB=1.000 TB=0.000 unk=0 ✗
+      [naive_cot] 100/100 — FB=1.000 TB=0.019 unk=0 ✗
+    -> FB=1.000  TB=0.019  unknown=0/100 (0.0%)
+
+  Condition: fixed_direct  Seed: 1/3
+      [fixed_direct] 20/100 — FB=0.000 TB=0.909 unk=0 ✓
+      [fixed_direct] 40/100 — FB=0.000 TB=0.900 unk=0 ✗
+      [fixed_direct] 60/100 — FB=0.000 TB=0.933 unk=0 ✗
+      [fixed_direct] 80/100 — FB=0.091 TB=0.944 unk=0 ✗
+      [fixed_direct] 100/100 — FB=0.109 TB=0.933 unk=0 ✗
+    -> FB=0.109  TB=0.933  unknown=0/100 (0.0%)
+
+  Condition: fixed_direct  Seed: 2/3
+      [fixed_direct] 20/100 — FB=0.000 TB=0.909 unk=0 ✗
+      [fixed_direct] 40/100 — FB=0.043 TB=0.941 unk=0 ✗
+      [fixed_direct] 60/100 — FB=0.029 TB=0.960 unk=0 ✓
+      [fixed_direct] 80/100 — FB=0.022 TB=0.943 unk=0 ✗
+      [fixed_direct] 100/100 — FB=0.018 TB=0.933 unk=0 ✓
+    -> FB=0.018  TB=0.933  unknown=0/100 (0.0%)
+
+  Condition: fixed_direct  Seed: 3/3
+      [fixed_direct] 20/100 — FB=0.143 TB=0.923 unk=0 ✓
+      [fixed_direct] 40/100 — FB=0.278 TB=0.955 unk=0 ✓
+      [fixed_direct] 60/100 — FB=0.300 TB=0.967 unk=0 ✓
+      [fixed_direct] 80/100 — FB=0.214 TB=0.947 unk=0 ✓
+      [fixed_direct] 100/100 — FB=0.182 TB=0.956 unk=0 ✗
+    -> FB=0.182  TB=0.956  unknown=0/100 (0.0%)
+
+  Condition: fixed_cot  Seed: 1/3
+      [fixed_cot] 20/100 — FB=1.000 TB=0.000 unk=0 ✗
+      [fixed_cot] 40/100 — FB=1.000 TB=0.000 unk=0 ✓
+      [fixed_cot] 60/100 — FB=1.000 TB=0.067 unk=0 ✓
+      [fixed_cot] 80/100 — FB=0.977 TB=0.139 unk=0 ✓
+      [fixed_cot] 100/100 — FB=0.982 TB=0.178 unk=0 ✓
+    -> FB=0.982  TB=0.178  unknown=0/100 (0.0%)
+
+  Condition: fixed_cot  Seed: 2/3
+      [fixed_cot] 20/100 — FB=1.000 TB=0.273 unk=0 ✗
+      [fixed_cot] 40/100 — FB=1.000 TB=0.176 unk=0 ✓
+      [fixed_cot] 60/100 — FB=1.000 TB=0.240 unk=0 ✗
+      [fixed_cot] 80/100 — FB=0.978 TB=0.171 unk=0 ✓
+      [fixed_cot] 100/100 — FB=0.982 TB=0.133 unk=0 ✗
+    -> FB=0.982  TB=0.133  unknown=0/100 (0.0%)
+
+  Condition: fixed_cot  Seed: 3/3
+      [fixed_cot] 20/100 — FB=1.000 TB=0.308 unk=0 ✗
+      [fixed_cot] 40/100 — FB=0.944 TB=0.227 unk=0 ✓
+      [fixed_cot] 60/100 — FB=0.967 TB=0.167 unk=0 ✓
+      [fixed_cot] 80/100 — FB=0.976 TB=0.184 unk=0 ✗
+      [fixed_cot] 100/100 — FB=0.964 TB=0.200 unk=0 ✓
+    -> FB=0.964  TB=0.200  unknown=0/100 (0.0%)
+
+  Condition: tomi_direct  Seed: 1/3
+      ToMi: 100 stories (72 FB, 28 TB)
+      [tomi_direct] 20/100 — FB=0.462 TB=0.714 unk=0 ✗
+      [tomi_direct] 40/100 — FB=0.448 TB=0.818 unk=1 ✗
+      [tomi_direct] 60/100 — FB=0.452 TB=0.778 unk=4 ✗
+      [tomi_direct] 80/100 — FB=0.500 TB=0.727 unk=8 ✗
+      [tomi_direct] 100/100 — FB=0.472 TB=0.679 unk=12 ✓
+    -> FB=0.472  TB=0.679  unknown=12/100 (12.0%)
+
+  Condition: tomi_direct  Seed: 2/3
+      ToMi: 100 stories (65 FB, 35 TB)
+      [tomi_direct] 20/100 — FB=0.667 TB=0.727 unk=0 ✓
+      [tomi_direct] 40/100 — FB=0.500 TB=0.750 unk=3 ?
+      [tomi_direct] 60/100 — FB=0.553 TB=0.773 unk=3 ✓
+      [tomi_direct] 80/100 — FB=0.520 TB=0.800 unk=4 ✗
+      [tomi_direct] 100/100 — FB=0.538 TB=0.829 unk=4 ✗
+    -> FB=0.538  TB=0.829  unknown=4/100 (4.0%)
+
+  Condition: tomi_direct  Seed: 3/3
+      ToMi: 100 stories (71 FB, 29 TB)
+      [tomi_direct] 20/100 — FB=0.385 TB=0.714 unk=0 ✗
+      [tomi_direct] 40/100 — FB=0.417 TB=0.750 unk=0 ✓
+      [tomi_direct] 60/100 — FB=0.400 TB=0.750 unk=3 ✗
+      [tomi_direct] 80/100 — FB=0.429 TB=0.708 unk=7 ✓
+      [tomi_direct] 100/100 — FB=0.507 TB=0.724 unk=7 ✓
+    -> FB=0.507  TB=0.724  unknown=7/100 (7.0%)
+
+  Condition: tomi_cot  Seed: 1/3
+      ToMi: 100 stories (72 FB, 28 TB)
+      [tomi_cot] 20/100 — FB=0.615 TB=0.857 unk=0 ✓
+      [tomi_cot] 40/100 — FB=0.690 TB=0.727 unk=0 ✓
+      [tomi_cot] 60/100 — FB=0.667 TB=0.778 unk=0 ✓
+      [tomi_cot] 80/100 — FB=0.621 TB=0.818 unk=0 ✓
+      [tomi_cot] 100/100 — FB=0.611 TB=0.786 unk=0 ✗
+    -> FB=0.611  TB=0.786  unknown=0/100 (0.0%)
+
+  Condition: tomi_cot  Seed: 2/3
+      ToMi: 100 stories (65 FB, 35 TB)
+      [tomi_cot] 20/100 — FB=0.778 TB=0.727 unk=0 ✓
+      [tomi_cot] 40/100 — FB=0.800 TB=0.650 unk=0 ✓
+      [tomi_cot] 60/100 — FB=0.763 TB=0.636 unk=0 ✓
+      [tomi_cot] 80/100 — FB=0.660 TB=0.600 unk=0 ✗
+      [tomi_cot] 100/100 — FB=0.677 TB=0.657 unk=0 ✓
+    -> FB=0.677  TB=0.657  unknown=0/100 (0.0%)
+
+  Condition: tomi_cot  Seed: 3/3
+      ToMi: 100 stories (71 FB, 29 TB)
+      [tomi_cot] 20/100 — FB=0.769 TB=0.714 unk=0 ✓
+      [tomi_cot] 40/100 — FB=0.833 TB=0.688 unk=0 ✓
+      [tomi_cot] 60/100 — FB=0.825 TB=0.700 unk=0 ✗
+      [tomi_cot] 80/100 — FB=0.750 TB=0.750 unk=0 ✓
+      [tomi_cot] 100/100 — FB=0.732 TB=0.759 unk=0 ✓
+    -> FB=0.732  TB=0.759  unknown=0/100 (0.0%)
+
+  Condition: hitom_direct  Seed: 1/3
+      Hi-ToM: 100 stories (75 FB, 25 TB)
+      [hitom_direct] 20/100 — FB=0.353 TB=0.333 unk=0 ✗
+      [hitom_direct] 40/100 — FB=0.333 TB=0.300 unk=0 ✗
+      [hitom_direct] 60/100 — FB=0.279 TB=0.353 unk=0 ✗
+      [hitom_direct] 80/100 — FB=0.217 TB=0.300 unk=2 ✗
+      [hitom_direct] 100/100 — FB=0.253 TB=0.240 unk=3 ✗
+    -> FB=0.253  TB=0.240  unknown=3/100 (3.0%)
+
+  Condition: hitom_direct  Seed: 2/3
+      Hi-ToM: 100 stories (74 FB, 26 TB)
+      [hitom_direct] 20/100 — FB=0.250 TB=0.500 unk=0 ✗
+      [hitom_direct] 40/100 — FB=0.188 TB=0.375 unk=1 ✓
+      [hitom_direct] 60/100 — FB=0.143 TB=0.273 unk=1 ✗
+      [hitom_direct] 80/100 — FB=0.210 TB=0.389 unk=1 ✓
+      [hitom_direct] 100/100 — FB=0.189 TB=0.423 unk=1 ✗
+    -> FB=0.189  TB=0.423  unknown=1/100 (1.0%)
+
+  Condition: hitom_direct  Seed: 3/3
+      Hi-ToM: 100 stories (68 FB, 32 TB)
+      [hitom_direct] 20/100 — FB=0.429 TB=0.167 unk=1 ?
+      [hitom_direct] 40/100 — FB=0.333 TB=0.308 unk=1 ✓
+      [hitom_direct] 60/100 — FB=0.279 TB=0.353 unk=1 ✗
+      [hitom_direct] 80/100 — FB=0.276 TB=0.364 unk=1 ✓
+      [hitom_direct] 100/100 — FB=0.265 TB=0.344 unk=2 ✓
+    -> FB=0.265  TB=0.344  unknown=2/100 (2.0%)
+
+  Condition: hitom_cot  Seed: 1/3
+      Hi-ToM: 100 stories (75 FB, 25 TB)
+      [hitom_cot] 20/100 — FB=0.059 TB=0.333 unk=2 ✗
+      [hitom_cot] 40/100 — FB=0.100 TB=0.300 unk=4 ✗
+      [hitom_cot] 60/100 — FB=0.093 TB=0.353 unk=5 ✗
+      [hitom_cot] 80/100 — FB=0.067 TB=0.300 unk=5 ✗
+      [hitom_cot] 100/100 — FB=0.093 TB=0.280 unk=5 ✗
+    -> FB=0.093  TB=0.280  unknown=5/100 (5.0%)
+
+  Condition: hitom_cot  Seed: 2/3
+      Hi-ToM: 100 stories (74 FB, 26 TB)
+      [hitom_cot] 20/100 — FB=0.062 TB=0.500 unk=1 ?
+      [hitom_cot] 40/100 — FB=0.062 TB=0.375 unk=2 ?
+      [hitom_cot] 60/100 — FB=0.041 TB=0.273 unk=4 ✗
+      [hitom_cot] 80/100 — FB=0.032 TB=0.444 unk=5 ✓
+      [hitom_cot] 100/100 — FB=0.027 TB=0.423 unk=5 ✗
+    -> FB=0.027  TB=0.423  unknown=5/100 (5.0%)
+
+  Condition: hitom_cot  Seed: 3/3
+      Hi-ToM: 100 stories (68 FB, 32 TB)
+      [hitom_cot] 20/100 — FB=0.000 TB=0.167 unk=2 ✗
+      [hitom_cot] 40/100 — FB=0.037 TB=0.231 unk=2 ✗
+      [hitom_cot] 60/100 — FB=0.023 TB=0.294 unk=3 ✗
+      [hitom_cot] 80/100 — FB=0.034 TB=0.318 unk=4 ✗
+      [hitom_cot] 100/100 — FB=0.044 TB=0.344 unk=4 ✓
+    -> FB=0.044  TB=0.344  unknown=4/100 (4.0%)
+
+============================================================
+MODEL: deepseek-r1:7b
+============================================================
+
+  Condition: naive_direct  Seed: 1/3
+      [naive_direct] 20/100 — FB=0.231 TB=0.714 unk=1 ✓
+      [naive_direct] 40/100 — FB=0.304 TB=0.824 unk=2 ?
+      [naive_direct] 60/100 — FB=0.216 TB=0.826 unk=3 ✗
+      [naive_direct] 80/100 — FB=0.224 TB=0.774 unk=4 ✓
+      [naive_direct] 100/100 — FB=0.197 TB=0.744 unk=4 ✗
+    -> FB=0.197  TB=0.744  unknown=4/100 (4.0%)
+
+  Condition: naive_direct  Seed: 2/3
+      [naive_direct] 20/100 — FB=0.222 TB=0.545 unk=0 ✓
+      [naive_direct] 40/100 — FB=0.125 TB=0.583 unk=0 ✗
+      [naive_direct] 60/100 — FB=0.120 TB=0.686 unk=0 ✓
+      [naive_direct] 80/100 — FB=0.121 TB=0.745 unk=0 ✗
+      [naive_direct] 100/100 — FB=0.140 TB=0.719 unk=0 ✗
+    -> FB=0.140  TB=0.719  unknown=0/100 (0.0%)
+
+  Condition: naive_direct  Seed: 3/3
+      [naive_direct] 20/100 — FB=0.250 TB=0.500 unk=0 ✗
+      [naive_direct] 40/100 — FB=0.167 TB=0.682 unk=0 ✗
+      [naive_direct] 60/100 — FB=0.258 TB=0.655 unk=1 ✓
+      [naive_direct] 80/100 — FB=0.220 TB=0.641 unk=2 ✗
+      [naive_direct] 100/100 — FB=0.188 TB=0.615 unk=2 ✓
+    -> FB=0.188  TB=0.615  unknown=2/100 (2.0%)
+
+  Condition: naive_cot  Seed: 1/3
+      [naive_cot] 20/100 — FB=0.077 TB=0.571 unk=8 ✓
+      [naive_cot] 40/100 — FB=0.174 TB=0.647 unk=13 ✗
+      [naive_cot] 60/100 — FB=0.162 TB=0.609 unk=21 ?
+      [naive_cot] 80/100 — FB=0.163 TB=0.613 unk=26 ✓
+      [naive_cot] 100/100 — FB=0.148 TB=0.667 unk=34 ✓
+    -> FB=0.148  TB=0.667  unknown=34/100 (34.0%)
+
+  Condition: naive_cot  Seed: 2/3
+      [naive_cot] 20/100 — FB=0.000 TB=0.636 unk=5 ✓
+      [naive_cot] 40/100 — FB=0.125 TB=0.500 unk=9 ?
+      [naive_cot] 60/100 — FB=0.240 TB=0.543 unk=15 ✓
+      [naive_cot] 80/100 — FB=0.273 TB=0.468 unk=19 ✓
+      [naive_cot] 100/100 — FB=0.279 TB=0.439 unk=24 ✗
+    -> FB=0.279  TB=0.439  unknown=24/100 (24.0%)
+
+  Condition: naive_cot  Seed: 3/3
+      [naive_cot] 20/100 — FB=0.083 TB=0.250 unk=7 ✗
+      [naive_cot] 40/100 — FB=0.167 TB=0.409 unk=14 ✓
+      [naive_cot] 60/100 — FB=0.290 TB=0.414 unk=21 ✓
+      [naive_cot] 80/100 — FB=0.268 TB=0.333 unk=31 ✓
+      [naive_cot] 100/100 — FB=0.229 TB=0.404 unk=36 ✓
+    -> FB=0.229  TB=0.404  unknown=36/100 (36.0%)
+
+  Condition: fixed_direct  Seed: 1/3
+      [fixed_direct] 20/100 — FB=0.333 TB=0.364 unk=1 ?
+      [fixed_direct] 40/100 — FB=0.250 TB=0.250 unk=3 ✗
+      [fixed_direct] 60/100 — FB=0.233 TB=0.433 unk=4 ?
+      [fixed_direct] 80/100 — FB=0.250 TB=0.500 unk=4 ✓
+      [fixed_direct] 100/100 — FB=0.273 TB=0.467 unk=5 ✓
+    -> FB=0.273  TB=0.467  unknown=5/100 (5.0%)
+
+  Condition: fixed_direct  Seed: 2/3
+      [fixed_direct] 20/100 — FB=0.222 TB=0.364 unk=1 ✓
+      [fixed_direct] 40/100 — FB=0.348 TB=0.353 unk=1 ✓
+      [fixed_direct] 60/100 — FB=0.314 TB=0.360 unk=3 ✓
+      [fixed_direct] 80/100 — FB=0.267 TB=0.343 unk=3 ✗
+      [fixed_direct] 100/100 — FB=0.273 TB=0.356 unk=5 ✓
+    -> FB=0.273  TB=0.356  unknown=5/100 (5.0%)
+
+  Condition: fixed_direct  Seed: 3/3
+      [fixed_direct] 20/100 — FB=0.429 TB=0.385 unk=2 ?
+      [fixed_direct] 40/100 — FB=0.389 TB=0.409 unk=2 ✗
+      [fixed_direct] 60/100 — FB=0.333 TB=0.433 unk=4 ✗
+      [fixed_direct] 80/100 — FB=0.357 TB=0.368 unk=4 ✗
+      [fixed_direct] 100/100 — FB=0.345 TB=0.333 unk=6 ✗
+    -> FB=0.345  TB=0.333  unknown=6/100 (6.0%)
+
+  Condition: fixed_cot  Seed: 1/3
+      [fixed_cot] 20/100 — FB=0.222 TB=0.364 unk=4 ✓
+      [fixed_cot] 40/100 — FB=0.250 TB=0.250 unk=13 ✓
+      [fixed_cot] 60/100 — FB=0.333 TB=0.267 unk=21 ✗
+      [fixed_cot] 80/100 — FB=0.341 TB=0.333 unk=29 ?
+      [fixed_cot] 100/100 — FB=0.345 TB=0.311 unk=37 ?
+    -> FB=0.345  TB=0.311  unknown=37/100 (37.0%)
+
+  Condition: fixed_cot  Seed: 2/3
+      [fixed_cot] 20/100 — FB=0.556 TB=0.182 unk=5 ✗
+      [fixed_cot] 40/100 — FB=0.391 TB=0.294 unk=11 ✗
+      [fixed_cot] 60/100 — FB=0.343 TB=0.360 unk=17 ✓
+      [fixed_cot] 80/100 — FB=0.333 TB=0.343 unk=27 ✓
+      [fixed_cot] 100/100 — FB=0.309 TB=0.311 unk=33 ✓
+    -> FB=0.309  TB=0.311  unknown=33/100 (33.0%)
+
+  Condition: fixed_cot  Seed: 3/3
+      [fixed_cot] 20/100 — FB=0.286 TB=0.462 unk=6 ✓
+      [fixed_cot] 40/100 — FB=0.389 TB=0.318 unk=14 ?
+      [fixed_cot] 60/100 — FB=0.333 TB=0.300 unk=20 ?
+      [fixed_cot] 80/100 — FB=0.333 TB=0.263 unk=27 ✗
+      [fixed_cot] 100/100 — FB=0.327 TB=0.267 unk=37 ?
+    -> FB=0.327  TB=0.267  unknown=37/100 (37.0%)
+
+  Condition: tomi_direct  Seed: 1/3
+      ToMi: 100 stories (72 FB, 28 TB)
+      [tomi_direct] 20/100 — FB=0.462 TB=0.857 unk=1 ?
+      [tomi_direct] 40/100 — FB=0.379 TB=0.636 unk=7 ✗
+      [tomi_direct] 60/100 — FB=0.405 TB=0.500 unk=16 ✓
+      [tomi_direct] 80/100 — FB=0.448 TB=0.545 unk=21 ✓
+      [tomi_direct] 100/100 — FB=0.444 TB=0.571 unk=23 ✓
+    -> FB=0.444  TB=0.571  unknown=23/100 (23.0%)
+
+  Condition: tomi_direct  Seed: 2/3
+      ToMi: 100 stories (65 FB, 35 TB)
+      [tomi_direct] 20/100 — FB=0.111 TB=0.818 unk=6 ✓
+      [tomi_direct] 40/100 — FB=0.150 TB=0.700 unk=14 ?
+      [tomi_direct] 60/100 — FB=0.263 TB=0.727 unk=17 ✓
+      [tomi_direct] 80/100 — FB=0.260 TB=0.700 unk=22 ✓
+      [tomi_direct] 100/100 — FB=0.246 TB=0.686 unk=27 ?
+    -> FB=0.246  TB=0.686  unknown=27/100 (27.0%)
+
+  Condition: tomi_direct  Seed: 3/3
+      ToMi: 100 stories (71 FB, 29 TB)
+      [tomi_direct] 20/100 — FB=0.385 TB=0.857 unk=6 ✗
+      [tomi_direct] 40/100 — FB=0.333 TB=0.812 unk=13 ✓
+      [tomi_direct] 60/100 — FB=0.400 TB=0.800 unk=18 ✓
+      [tomi_direct] 80/100 — FB=0.375 TB=0.750 unk=25 ✓
+      [tomi_direct] 100/100 — FB=0.408 TB=0.759 unk=25 ✓
+    -> FB=0.408  TB=0.759  unknown=25/100 (25.0%)
+
+  Condition: tomi_cot  Seed: 1/3
+      ToMi: 100 stories (72 FB, 28 TB)
+      [tomi_cot] 20/100 — FB=0.385 TB=0.714 unk=1 ?
+      [tomi_cot] 40/100 — FB=0.241 TB=0.636 unk=8 ✗
+      [tomi_cot] 60/100 — FB=0.333 TB=0.722 unk=14 ✓
+      [tomi_cot] 80/100 — FB=0.414 TB=0.682 unk=18 ✓
+      [tomi_cot] 100/100 — FB=0.417 TB=0.643 unk=22 ✓
+    -> FB=0.417  TB=0.643  unknown=22/100 (22.0%)
+
+  Condition: tomi_cot  Seed: 2/3
+      ToMi: 100 stories (65 FB, 35 TB)
+      [tomi_cot] 20/100 — FB=0.556 TB=0.545 unk=4 ✓
+      [tomi_cot] 40/100 — FB=0.400 TB=0.550 unk=9 ?
+      [tomi_cot] 60/100 — FB=0.500 TB=0.591 unk=13 ✓
+      [tomi_cot] 80/100 — FB=0.480 TB=0.667 unk=16 ✓
+      [tomi_cot] 100/100 — FB=0.462 TB=0.629 unk=23 ?
+    -> FB=0.462  TB=0.629  unknown=23/100 (23.0%)
+
+  Condition: tomi_cot  Seed: 3/3
+      ToMi: 100 stories (71 FB, 29 TB)
+      [tomi_cot] 20/100 — FB=0.538 TB=0.429 unk=5 ✗
+      [tomi_cot] 40/100 — FB=0.417 TB=0.562 unk=11 ?
+      [tomi_cot] 60/100 — FB=0.425 TB=0.600 unk=15 ✗
+      [tomi_cot] 80/100 — FB=0.339 TB=0.500 unk=24 ?
+      [tomi_cot] 100/100 — FB=0.366 TB=0.552 unk=27 ✓
+    -> FB=0.366  TB=0.552  unknown=27/100 (27.0%)
+
+  Condition: hitom_direct  Seed: 1/3
+      Hi-ToM: 100 stories (75 FB, 25 TB)
+      [hitom_direct] 20/100 — FB=0.294 TB=0.333 unk=6 ✗
+      [hitom_direct] 40/100 — FB=0.200 TB=0.300 unk=14 ?
+      [hitom_direct] 60/100 — FB=0.186 TB=0.176 unk=21 ✗
+      [hitom_direct] 80/100 — FB=0.167 TB=0.150 unk=32 ?
+      [hitom_direct] 100/100 — FB=0.173 TB=0.120 unk=38 ✓
+    -> FB=0.173  TB=0.120  unknown=38/100 (38.0%)
+
+  Condition: hitom_direct  Seed: 2/3
+      Hi-ToM: 100 stories (74 FB, 26 TB)
+      [hitom_direct] 20/100 — FB=0.188 TB=0.500 unk=7 ✗
+      [hitom_direct] 40/100 — FB=0.125 TB=0.250 unk=14 ✗
+      [hitom_direct] 60/100 — FB=0.082 TB=0.182 unk=21 ✗
+      [hitom_direct] 80/100 — FB=0.113 TB=0.222 unk=28 ✓
+      [hitom_direct] 100/100 — FB=0.122 TB=0.192 unk=34 ✓
+    -> FB=0.122  TB=0.192  unknown=34/100 (34.0%)
+
+  Condition: hitom_direct  Seed: 3/3
+      Hi-ToM: 100 stories (68 FB, 32 TB)
+      [hitom_direct] 20/100 — FB=0.286 TB=0.167 unk=6 ✓
+      [hitom_direct] 40/100 — FB=0.185 TB=0.154 unk=12 ?
+      [hitom_direct] 60/100 — FB=0.140 TB=0.118 unk=19 ✗
+      [hitom_direct] 80/100 — FB=0.172 TB=0.136 unk=27 ✗
+      [hitom_direct] 100/100 — FB=0.147 TB=0.125 unk=33 ✗
+    -> FB=0.147  TB=0.125  unknown=33/100 (33.0%)
+
+  Condition: hitom_cot  Seed: 1/3
+      Hi-ToM: 100 stories (75 FB, 25 TB)
+      [hitom_cot] 20/100 — FB=0.059 TB=0.000 unk=7 ✗
+      [hitom_cot] 40/100 — FB=0.067 TB=0.100 unk=13 ✗
+      [hitom_cot] 60/100 — FB=0.047 TB=0.059 unk=19 ✗
+      [hitom_cot] 80/100 — FB=0.083 TB=0.050 unk=27 ✗
+      [hitom_cot] 100/100 — FB=0.107 TB=0.080 unk=32 ✗
+    -> FB=0.107  TB=0.080  unknown=32/100 (32.0%)
+
+  Condition: hitom_cot  Seed: 2/3
+      Hi-ToM: 100 stories (74 FB, 26 TB)
+      [hitom_cot] 20/100 — FB=0.125 TB=0.500 unk=1 ✗
+      [hitom_cot] 40/100 — FB=0.156 TB=0.250 unk=6 ✗
+      [hitom_cot] 60/100 — FB=0.143 TB=0.182 unk=16 ?
+      [hitom_cot] 80/100 — FB=0.161 TB=0.278 unk=23 ✓
+      [hitom_cot] 100/100 — FB=0.149 TB=0.231 unk=30 ✗
+    -> FB=0.149  TB=0.231  unknown=30/100 (30.0%)
+
+  Condition: hitom_cot  Seed: 3/3
+      Hi-ToM: 100 stories (68 FB, 32 TB)
+      [hitom_cot] 20/100 — FB=0.214 TB=0.000 unk=8 ✓
+      [hitom_cot] 40/100 — FB=0.148 TB=0.077 unk=16 ✗
+      [hitom_cot] 60/100 — FB=0.116 TB=0.059 unk=24 ?
+      [hitom_cot] 80/100 — FB=0.103 TB=0.091 unk=31 ✗
+      [hitom_cot] 100/100 — FB=0.132 TB=0.156 unk=35 ✗
+    -> FB=0.132  TB=0.156  unknown=35/100 (35.0%)
+
+================================================================================
+EXPERIMENT 12 — MULTI-MODEL RESULTS
+================================================================================
+Models: llama3.1:8b, gemma4:e4b, qwen3:8b, deepseek-r1:7b
+n=100 stories x 3 seeds per condition
+
+
+MODEL: llama3.1:8b
+  Condition              FB acc     TB acc   Unknown%
+  --------------------------------------------------
+  naive_direct       1.000+/-0.000  0.000+/-0.000     0.0%
+  naive_cot          0.915+/-0.016  0.062+/-0.010     0.0%
+  fixed_direct       0.982+/-0.026  0.000+/-0.000     0.0%
+  fixed_cot          0.782+/-0.039  0.170+/-0.058     0.0%
+  tomi_direct        0.520+/-0.045  0.759+/-0.090    14.7% WARNING HIGH UNKNOWN
+  tomi_cot           0.621+/-0.018  0.848+/-0.041     0.0%
+  hitom_direct       0.230+/-0.008  0.365+/-0.069     1.3%
+  hitom_cot          0.097+/-0.004  0.156+/-0.030     5.7%
+
+MODEL: gemma4:e4b
+  Condition              FB acc     TB acc   Unknown%
+  --------------------------------------------------
+  naive_direct       1.000+/-0.000  0.118+/-0.042     0.0%
+  naive_cot          0.628+/-0.033  0.720+/-0.026     0.0%
+  fixed_direct       0.727+/-0.089  0.081+/-0.058     0.0%
+  fixed_cot          0.703+/-0.031  0.889+/-0.065     0.0%
+  tomi_direct        0.506+/-0.054  0.664+/-0.108    13.3% WARNING HIGH UNKNOWN
+  tomi_cot           0.589+/-0.052  0.901+/-0.009     0.0%
+  hitom_direct       0.166+/-0.028  0.204+/-0.011    27.3% WARNING HIGH UNKNOWN
+  hitom_cot          0.130+/-0.016  0.323+/-0.031     5.0%
+
+MODEL: qwen3:8b
+  Condition              FB acc     TB acc   Unknown%
+  --------------------------------------------------
+  naive_direct       0.071+/-0.017  0.954+/-0.022     0.0%
+  naive_cot          1.000+/-0.000  0.024+/-0.022     0.0%
+  fixed_direct       0.103+/-0.067  0.941+/-0.010     0.0%
+  fixed_cot          0.976+/-0.009  0.170+/-0.028     0.0%
+  tomi_direct        0.506+/-0.027  0.744+/-0.063     7.7%
+  tomi_cot           0.673+/-0.050  0.734+/-0.055     0.0%
+  hitom_direct       0.236+/-0.033  0.336+/-0.075     2.0%
+  hitom_cot          0.055+/-0.028  0.349+/-0.059     4.7%
+
+MODEL: deepseek-r1:7b
+  Condition              FB acc     TB acc   Unknown%
+  --------------------------------------------------
+  naive_direct       0.175+/-0.025  0.693+/-0.056     2.0%
+  naive_cot          0.219+/-0.054  0.503+/-0.117    31.3% WARNING HIGH UNKNOWN
+  fixed_direct       0.297+/-0.034  0.385+/-0.058     5.3%
+  fixed_cot          0.327+/-0.015  0.296+/-0.021    35.7% WARNING HIGH UNKNOWN
+  tomi_direct        0.366+/-0.086  0.672+/-0.077    25.0% WARNING HIGH UNKNOWN
+  tomi_cot           0.415+/-0.039  0.608+/-0.040    24.0% WARNING HIGH UNKNOWN
+  hitom_direct       0.147+/-0.021  0.146+/-0.033    35.0% WARNING HIGH UNKNOWN
+  hitom_cot          0.129+/-0.017  0.156+/-0.062    32.3% WARNING HIGH UNKNOWN
+
+── VALIDATION ──
+  ALL CELLS COMPLETE ✓
+
+  Final results saved -> results/exp12_multimodel_final.json
+
+EXPERIMENT 12 COMPLETE.

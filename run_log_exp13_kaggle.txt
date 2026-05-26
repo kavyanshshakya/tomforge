@@ -1,0 +1,114 @@
+======================================================================
+  Experiment 13 — Mamba Architecture: Convergence Gap Analysis
+  Kaggle T4 GPU — 10 seeds per architecture
+======================================================================
+  Mamba-1 available
+  Mamba-2 available
+  Device: cuda
+  Vocab size: 32
+
+  Seeds: 10  |  Steps: 3000  |  Threshold: 0.85  |  Eval every: 100
+
+  Hypothesis: Sequential architectures (LSTM, Mamba) show
+  TB-before-FB ordering; Mamba-2 weaker than Mamba-1 (closer to attn)
+
+  ============================================================
+  LSTM 2L  [REFERENCE — expect d≈1.50, p<0.01]  (61,472 params)
+  ============================================================
+    Seed  1: TB@  800  FB@ 1000  gap=+200
+    Seed  2: TB@ 1000  FB@ 1000  gap= 0
+    Seed  3: TB@  900  FB@ 1000  gap=+100
+    Seed  4: TB@  500  FB@  500  gap= 0
+    Seed  5: TB@ 1100  FB@ 1200  gap=+100
+    Seed  6: TB@  600  FB@  700  gap=+100
+    Seed  7: TB@  800  FB@  900  gap=+100
+    Seed  8: TB@ 1100  FB@ 1200  gap=+100
+    Seed  9: TB@ 2100  FB@ 2300  gap=+200
+    Seed 10: TB@  800  FB@ 1000  gap=+200
+
+  Result: mean=+110±74 steps  t-test p=0.001**  Wilcoxon p=0.004**  d=1.49  ✓
+
+  ============================================================
+  Mamba-1 Small (64d, 4L)  [Gu & Dao 2023]  (137,888 params)
+  ============================================================
+    Seed  1: TB@  400  FB@  500  gap=+100
+    Seed  2: TB@  300  FB@  300  gap= 0
+    Seed  3: TB@  300  FB@  300  gap= 0
+    Seed  4: TB@  300  FB@  300  gap= 0
+    Seed  5: TB@  300  FB@  400  gap=+100
+    Seed  6: TB@  300  FB@  400  gap=+100
+    Seed  7: TB@  400  FB@  500  gap=+100
+    Seed  8: TB@  200  FB@  200  gap= 0
+    Seed  9: TB@  300  FB@  300  gap= 0
+    Seed 10: TB@  300  FB@  300  gap= 0
+
+  Result: mean=+40±52 steps  t-test p=0.018*  Wilcoxon p=0.062n.s.  d=0.77  △ (tests disagree)
+
+  ============================================================
+  Mamba-1 Tiny (32d, 2L)  [Gu & Dao 2023]  (23,520 params)
+  ============================================================
+    Seed  1: TB@  500  FB@  500  gap= 0
+    Seed  2: TB@  300  FB@  400  gap=+100
+    Seed  3: TB@  400  FB@  400  gap= 0
+    Seed  4: TB@  300  FB@  400  gap=+100
+    Seed  5: TB@  300  FB@  300  gap= 0
+    Seed  6: TB@  400  FB@  300  gap=-100
+    Seed  7: TB@  600  FB@  700  gap=+100
+    Seed  8: TB@  400  FB@  400  gap= 0
+    Seed  9: TB@  400  FB@  500  gap=+100
+    Seed 10: TB@  300  FB@  500  gap=+200
+
+  Result: mean=+50±85 steps  t-test p=0.048*  Wilcoxon p=0.094n.s.  d=0.59  △ (tests disagree)
+
+  ============================================================
+  Mamba-2 Small (64d, 4L)  [Dao & Gu 2024 — SSD]  (148,320 params)
+  ============================================================
+    Seed  1: TB@  200  FB@  200  gap= 0
+    Seed  2: TB@  200  FB@  100  gap=-100
+    Seed  3: TB@  100  FB@  100  gap= 0
+    Seed  4: TB@  100  FB@  200  gap=+100
+    Seed  5: TB@  100  FB@  200  gap=+100
+    Seed  6: TB@  100  FB@  200  gap=+100
+    Seed  7: TB@  100  FB@  200  gap=+100
+    Seed  8: TB@  100  FB@  200  gap=+100
+    Seed  9: TB@  100  FB@  200  gap=+100
+    Seed 10: TB@  200  FB@  100  gap=-100
+
+  Result: mean=+40±84 steps  t-test p=0.084n.s.  Wilcoxon p=0.145n.s.  d=0.47  ✓
+
+  ============================================================
+  Mamba-2 Tiny (32d, 2L)  [Dao & Gu 2024 — SSD]  (26,768 params)
+  ============================================================
+    Seed  1: TB@  200  FB@  200  gap= 0
+    Seed  2: TB@  200  FB@  200  gap= 0
+    Seed  3: TB@  200  FB@  200  gap= 0
+    Seed  4: TB@  200  FB@  200  gap= 0
+    Seed  5: TB@  400  FB@  300  gap=-100
+    Seed  6: TB@  200  FB@  200  gap= 0
+    Seed  7: TB@  300  FB@  300  gap= 0
+    Seed  8: TB@  300  FB@  300  gap= 0
+    Seed  9: TB@  200  FB@  200  gap= 0
+    Seed 10: TB@  200  FB@  200  gap= 0
+
+  Result: mean=-10±32 steps  t-test p=0.828n.s.  Wilcoxon p=1.000n.s.  d=-0.32  ✓
+
+
+===========================================================================
+EXPERIMENT 13 — FINAL SUMMARY
+===========================================================================
+  Model                                           Gap     SD      t-p      W-p      d  Sig
+  ---------------------------------------------------------------------------
+  LSTM 2L  [REFERENCE]                           +110     74    0.001    0.004   1.49  ** ✓
+  Mamba-1 Small (64d, 4L)  [Gu & Dao 2023]        +40     52    0.018    0.062   0.77  * △
+  Mamba-1 Tiny (32d, 2L)  [Gu & Dao 2023]         +50     85    0.048    0.094   0.59  * △
+  Mamba-2 Small (64d, 4L)  [Dao & Gu 2024]        +40     84    0.084    0.145   0.47  n.s. ✓
+  Mamba-2 Tiny (32d, 2L)  [Dao & Gu 2024]         -10     32    0.828    1.000  -0.32  n.s. ✓
+
+  Reference from Exp04:
+    Transformer 1L: mean=-180, p=0.756 n.s., d=-0.23
+    Transformer 2L: mean=-100, p=0.826 n.s., d=-0.31
+
+  Confirmed gradient (sequential constraint decreasing):
+    LSTM (+110**) > Mamba-1 (+40-50*) > Mamba-2 (+40 n.s.) > Transformer (negative n.s.)
+  Mamba-2 Tiny at d=-0.32: indistinguishable from Transformer.
+  SSD design reduces sequential bias to attention-like levels.
